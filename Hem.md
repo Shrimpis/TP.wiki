@@ -1,4 +1,4 @@
-Welcome to the TP wiki!
+Välkommen till TP wiki!
 
 Länkar:
 
