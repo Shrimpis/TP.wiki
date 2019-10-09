@@ -38,7 +38,7 @@ Funktionerna anropas via en URL med hjälp av en switch-case som kollar efter vi
 ```
 
 ### Hur man gör ett anrop
-Först måste funktionen väljas mellan _skapa.php_, _redigera.php_ och _tabort.php_. Därefter matas Licensnyckeln in för att få tillgång till funktionen. Sedan ska funktionens uppgift i t.ex. tabort.php väljas, alltså om man vill ta bort en blogg, kommentar eller ett inlägg osv. Till sist så måste variablerna som funktionen kräver skrivas i anropet. Dessa separeras med &-tecknet. 
+Först måste funktionen väljas mellan _skapa.php_, _redigera.php_ och _tabort.php_. Därefter ska funktionens uppgift i t.ex. tabort.php väljas, alltså om man vill ta bort en blogg, kommentar eller ett inlägg osv. Till sist så måste variablerna som funktionen kräver skrivas i anropet. Dessa separeras med &-tecknet. 
 
 Exempel på ett anrop:
 localhost/tp/funktioner/**tabort.php**?**funktion**=**tabortBlogg**&BID=5
