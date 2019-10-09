@@ -1,0 +1,199 @@
+### Introduktion
+Alla dessa funktioner är uppbyggda med hjälp av _function _i PHP. 
+Varje funktion namnges enlig följande standard i sin respektive PHP-fil (skapa.php, redigera.php och tabort.php):
+
+```php
+1.	function tabortBlogg(){  
+2.	  
+3.	}  
+4.	  
+5.	function tabortInlagg(){  
+6.	  
+7.	}  
+8.	  
+9.	function tabortTextruta(){  
+10.	  
+11.	}  
+
+```
+
+Funktionerna anropas via en URL med hjälp av en switch-case som kollar efter vilken funktion, _f_, som anropas:
+```php
+1.	switch($_POST['funktion']) {  
+2.	    case 'tabortBlogg':  
+3.	        tabortBlogg();  
+4.	        break;  
+5.	    case 'tabortInlagg';  
+6.	        tabortInlagg();  
+7.	        break;  
+8.	    case 'tabortKommentar';  
+9.	        tabortKommentar();  
+10.	        break;  
+11.	    case 'tabortTextruta';  
+12.	        tabortTextruta();  
+13.	        break;  
+14.	    default:  
+15.	        echo "ERROR: Något fel med URL-parametrarna för din begäran. Kontrollera dokumentationen.";  
+16.	    }  
+```
+
+### Hur man gör ett anrop
+Först måste funktionen väljas mellan _skapa.php_, _redigera.php_ och _tabort.php_. Därefter matas Licensnyckeln in för att få tillgång till funktionen. Sedan ska funktionens uppgift i t.ex. tabort.php väljas, alltså om man vill ta bort en blogg, kommentar eller ett inlägg osv. Till sist så måste variablerna som funktionen kräver skrivas i anropet. Dessa separeras med &-tecknet. 
+
+Exempel på ett anrop:
+localhost/tp/funktioner/**tabort.php**?**funktion**=**tabortBlogg**&BID=5
+
+### Skapa
+Funktionen skapa är uppdelad i sju separata funktioner:
+
+_skapaBlogg:_
+```php
+1.	$UID = $_POST['UID'];  
+2.	$title = $_POST['title'];  
+3.	$skapaBlogg = "INSERT INTO blogg(title,UID) VALUES('{$title}',$usrid)";  
+```
+Variabler som används: **UID** och **title**. (Vilken användare som gör bloggen, bloggtiteln)
+
+
+_skapaInlagg:_
+```php
+1.  
+2. 
+3.  
+```
+Variabler som används: **BID** och **title**.
+
+
+För att kunna använda blogginlägg funktionen som skickar blogginlägg data till databasen, så måste man mata in (BID (blogg ID för bloggen som inlägget skall läggas in på),titel på inlägg).
+
+_skapaTextruta:_
+```php
+1.  
+2. 
+3.  
+```
+Variabler som används: **IID**, **BID**, **rubrik**, **text** och **ordning**.
+
+
+_skapaBildruta:_
+```php
+1.  
+2. 
+3.  
+```
+Variabler som används: **IID**, **BID**, **bild** och **ordning**.
+
+
+_skapaKommentar:_
+```php
+1.	$UID = mysqli_real_escape_string($conn, $_POST['UID']);
+2.	$IID = mysqli_real_escape_string($conn, $_POST['IID']);  
+3.	$text = mysqli_real_escape_string($conn, $_POST['text']);
+4.	$hierarchyID = mysqli_real_escape_string($conn, $_POST['hierarchyID']);  
+5.	$skapaKommentar = "INSERT INTO kommentar (UID, IID, text, hierarchyID) VALUES ('$UID', '$IID', '{$text}', '$hierarchyID')";  
+```
+Variabler som används: **UID**, **IID**, **text** och **heirarchyID**. (användaren som kommenterar, Inlägget som kommentaren kommenteras på, kommentarstext, HierarchyID är id’t på kommentaren som man svarar på. Om HierarchyID = 0 är det kommenterat på inlägget. Annars tillhör det en kommentar.)
+
+
+_sattaOrdning:_
+```php
+1.  
+2. 
+3.  
+```
+Variabler som används: EJ DOKUMENTERAD.
+
+
+### Redigera
+Funktionen redigera är uppdelad i fyra separata funktioner:
+
+_redigeraBlogg_:
+```php
+1.	$BID = $_POST['BID'];  
+2.	$title = $_POST['titel'];  
+3.	$sql = "UPDATE blogg SET title = '{$title}' WHERE BID = $KID";
+```
+Variabler som används: **BID** och **title**.
+
+
+_redigeraKommentar_:
+```php
+1.	$KID = $_POST['KID'];  
+2.	$text = $_POST['text'];  
+3.	$sql = "UPDATE kommentar SET text = '{$text}' WHERE KID = $KID";  
+```
+Variabler som används: **KID** och **text**.
+
+
+_redigeraTextruta_:
+```php
+1.	$RID = $_POST['RID'];  
+2.	$text = $_POST['text'];  
+3.	$ordning = $_POST['ordning'];  
+4.	$sql = "UPDATE textruta SET text = '{$text}' WHERE RID = $RID";  
+5.	$sql2 = "UPDATE rutor SET ordning = $ordning WHERE RID = $RID";  
+```
+Variabler som används: **RID**, **text** och **ordning**.
+
+
+_redigeraInlagg_:
+```php
+1.	$IID = $_GET['IID'];  
+2.	$title = $_GET['titel'];  
+3.	$sql = "UPDATE blogginlagg SET title = '{$title}' WHERE IID = $IID";  
+```
+Variabler som används: **IID** och **titel**.
+
+
+### Ta bort
+Funktionen för att ta bort är uppdelad i fyra separata funktioner:
+
+_tabortBlogg_:
+```php
+1.	$BID = mysqli_real_escape_string($conn, $_POST['BID']);  
+2.	    $sql = "DELETE FROM blogg WHERE BID='{$BID}'";  
+3.	    $sql2 = "DELETE FROM blogginlagg WHERE BID='{$BID}'";  
+4.	  
+5.	    $IIDarray = ($conn->query("SELECT IID from blogginlagg where BID ='{$BID}'"));  
+6.	      
+7.	    while($row = $IIDarray->fetch_assoc()){  
+8.	        $IID= $row['IID'];  
+9.	          
+10.	        $sql3="DELETE FROM textruta WHERE IID=$IID";  
+11.	        $sql4="DELETE FROM rutor WHERE IID=$IID";  
+12.	        $sql5="DELETE FROM kommentar WHERE IID=$IID";  
+13.	          
+14.	        $conn->query($sql3);  
+15.	        $conn->query($sql4);  
+16.	        $conn->query($sql5);  
+17.	          
+18.	    }  
+```
+Variabler som används: **BID**.
+
+
+_tabortInlagg_:
+```php
+1.	$IID = mysqli_real_escape_string($conn, $_POST['IID']);  
+2.	$sql = "DELETE FROM blogginlagg WHERE IID='{$IID}'";  
+3.	$sql2 = "DELETE FROM rutor WHERE IID='{$IID}'";  
+4.	$sql3 = "DELETE FROM textruta WHERE IID='{$IID}'";  
+5.	$sql5="DELETE FROM kommentar WHERE IID=$IID";  
+```
+Variabler som används: **IID**.
+
+
+_tabortKommentar_:
+```php
+1.	$KID = mysqli_real_escape_string($conn, $_POST['KID']);  
+2.	$sql = "DELETE FROM kommentar WHERE KID='{$KID}'";  
+```
+Variabler som används: **KID**.
+
+
+_tabortTextruta_:
+```php
+1.	$RID = mysqli_real_escape_string($conn, $_POST['RID']);  
+2.	$sql = "DELETE FROM rutor WHERE RID='{$RID}'";  
+```
+Variabler som används: **RID**.
