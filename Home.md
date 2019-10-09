@@ -1,6 +1,6 @@
 Välkommen till TP wiki!
 
-Länkar:
+Viktiga Länkar:
 
 [Funktioner för Blogg: Skapa, Redigera och ta bort](https://github.com/Shrimpis/TP/wiki/Funktioner-f%C3%B6r-Blogg:-Skapa,-Redigera-och-ta-bort)
 
