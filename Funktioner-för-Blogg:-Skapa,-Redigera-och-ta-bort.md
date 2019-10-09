@@ -1,5 +1,5 @@
 ### Introduktion
-Alla dessa funktioner är uppbyggda med hjälp av _function _i PHP. 
+Alla dessa funktioner är uppbyggda med hjälp av _function_ i PHP. 
 Varje funktion namnges enlig följande standard i sin respektive PHP-fil (skapa.php, redigera.php och tabort.php):
 
 ```php
