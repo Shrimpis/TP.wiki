@@ -26,7 +26,7 @@ Funktionerna anropas via en URL med hjälp av en switch-case som kollar efter vi
 Först måste funktionen väljas mellan _skapa.php_, _redigera.php_ och _tabort.php_. Därefter ska funktionens uppgift i t.ex. tabort.php väljas, alltså om man vill ta bort en blogg, kommentar eller ett inlägg osv. Till sist så måste variablerna som funktionen kräver skrivas i anropet. Dessa separeras med &-tecknet. 
 
 Exempel på ett anrop:
-localhost/tp/Konton/funktioner/**tabort.php**?**funktion**=**skapakommentar**&anamn=pizzaboi
+localhost/tp/Konton/funktioner/**skapa.php**?**funktion**=**skapakommentar**&anamn=pizzaboi
 
 ### Skapa
 Funktionen skapa är uppdelad i separata funktioner:
@@ -37,7 +37,7 @@ _skapaKommentar:_
 2.	$password = slumplosen(10); 
 3.	$sql= "INSERT INTO anvandare(anamn, losenord) VALUES ('$username','$password')";  
 ```
-Variabler som används: **anamn**. (användarnamnet)
+Variabler som används: **anamn**. (användarnamnet). Lösenord slumpas av funktionen till ett 10 teckens lösenord
 
 
 _skapa:_
