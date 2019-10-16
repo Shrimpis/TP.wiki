@@ -64,5 +64,5 @@ _redigeraRoll:_
 2.  $rollid = $_POST['rollid'];
 
 ```
-Variabler som används: **anvandarId* och **rollid**. anvandarId är användarens unika id och rollid är id't på rollen som användaren ska ha (ex admin=2, gast=5). båda skall endast ha ett nummer.
+Variabler som används: **anvandarId** och **rollid**. anvandarId är användarens unika id och rollid är id't på rollen som användaren ska ha (ex admin=2, gast=5). båda skall endast ha ett nummer.
 
