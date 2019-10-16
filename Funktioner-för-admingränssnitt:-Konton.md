@@ -40,12 +40,13 @@ _skapaKommentar:_
 Variabler som används: **anamn**. (användarnamnet). Lösenord slumpas av funktionen till ett 10 teckens lösenord
 
 
-_skapa:_
+_skapaKonto:_
 ```php
-1.  
-2. 
-3.  
+1.  $username = $_POST['anamn'];
+2.  $rollid = $_POST['rollid'];
+3.  $sql = "INSERT INTO anvandare(anamn, losenord) VALUES ('$username','$password')";
+4.  $sql2 = ("INSERT INTO anvandarroll(anvandarid,rollid) VALUES ($USID,$rollid)");
 ```
-Variabler som används: **** och ****.
+Variabler som används: **anamn** och **rollid**. anamn är användarnamn och rollid är id't på rollen som användaren ska ha (ex admin=2).
 
 
