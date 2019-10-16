@@ -29,15 +29,9 @@ Exempel på ett anrop:
 localhost/tp/Konton/funktioner/**skapa.php**?**funktion**=**skapakommentar**&anamn=pizzaboi
 
 ### Skapa
-Funktionen skapa är uppdelad i separata funktioner:
+Funktionen skapa är uppdelad i flera funktioner, men bara 1 anropas utifrån:
 
-_skapaKommentar:_
-```php
-1.	$username= $_POST['uname'];  
-2.	$password = slumplosen(10); 
-3.	$sql= "INSERT INTO anvandare(anamn, losenord) VALUES ('$username','$password')";  
-```
-Variabler som används: **anamn**. (användarnamnet). Lösenord slumpas av funktionen till ett 10 teckens lösenord
+
 
 
 _skapaKonto:_
@@ -47,6 +41,28 @@ _skapaKonto:_
 3.  $sql = "INSERT INTO anvandare(anamn, losenord) VALUES ('$username','$password')";
 4.  $sql2 = ("INSERT INTO anvandarroll(anvandarid,rollid) VALUES ($USID,$rollid)");
 ```
-Variabler som används: **anamn** och **rollid**. anamn är användarnamn och rollid är id't på rollen som användaren ska ha (ex admin=2).
+Variabler som används: **anamn** och **rollid**. anamn är användarnamn och rollid är id't på rollen som användaren ska ha (ex admin=2). Lösenord slumpas av funktionen till ett 10 teckens lösenord
 
+### redigera
+Funktionen redigera är uppdelad i separata funktioner:
+
+_redigeraKonto:_
+```php
+1.	$anvandarid = $_POST['anvandarid'];
+2.	$anamn = $_POST['anamn'];
+3.      $losenord = $_POST['losenord']; 
+4.	 
+5.	$fnamn = $_POST['fnamn'];
+6.      $enamn = $_POST['enamn'];
+7.      $email = $_POST['email']; 
+```
+Variabler som används: **anvandarid,anamn,losenord,fnamn,enamn,email**. (användarens id, det nya användarnamnet, det nya lösenordet, det nya förnamnet, det nya efternamnet, det nya emailet. Om man bara vill redigera en eller några få av dessa data så kan man skicka med gammal data så ändras bara dem som får ny data). 
+
+_redigeraRoll:_
+```php
+1.  $anvandarid = $_POST['anvandarId'];
+2.  $rollid = $_POST['rollid'];
+
+```
+Variabler som används: **anvandarId* och **rollid**. anvandarId är användarens unika id och rollid är id't på rollen som användaren ska ha (ex admin=2, gast=5). båda skall endast ha ett nummer.
 
