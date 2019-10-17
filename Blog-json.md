@@ -1,6 +1,7 @@
 # Json:
 ### URL användning:
 **antal** är inte klar.
+
 **anvandare**=”nummer” & **blogg**=”nummer” & **inlagg**=”nummer” **antal**=”nummer”.
  om inget är valt så visas alla användare. denna json innehåller **anamn**, **email **och **id**
 
