@@ -10,6 +10,6 @@ innehåller information om användaren och en array som heter **bloggar**. denna
 Om **anvandare **och **blogg **är set så visas titeln och alla inlägg.
 innehåller information på användaren och bloggen som är vald.
 
-Om **anvandare**, **blogg **och **inlagg **är set så visas allt i det inlägget.
+Om **anvandare**, **blogg**och **inlagg**är set så visas allt i det inlägget.
 antal är mängden av nått som ska visas, exempel om bara anvandare är set och antal är =5 så kommer endast de 5 första bloggar visas för den användaren.
 
