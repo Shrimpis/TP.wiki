@@ -13,5 +13,6 @@ innehåller information på användaren och bloggen som är vald. den har även 
 
 
 Om **anvandare**, **blogg** och **inlagg** är set så visas allt i det inlägget.
+
 det finns **datum** en array som heter **gillningar** ett **id**, **innehall** en array som heter **kommentarer**
 
