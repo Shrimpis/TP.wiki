@@ -44,7 +44,7 @@ Exempel på ett anrop:
 localhost/tp/funktioner/**tabort.php**?**funktion**=**tabortBlogg**&BID=5
 
 ### Skapa
-Funktionen skapa är uppdelad i sju separata funktioner:
+Funktionen skapa är uppdelad i flera separata funktioner:
 
 _skapaBlogg:_
 ```php
