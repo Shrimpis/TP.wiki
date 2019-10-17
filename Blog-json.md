@@ -13,5 +13,5 @@ innehåller information på användaren och bloggen som är vald. den har även 
 
 
 Om **anvandare**, **blogg** och **inlagg** är set så visas allt i det inlägget.
-antal är mängden av nått som ska visas, exempel om bara anvandare är set och antal är =5 så kommer endast de 5 första bloggar visas för den användaren.
+det finns **datum** en array som heter **gillningar** ett **id**, **innehall** en array som heter **kommentarer**
 
