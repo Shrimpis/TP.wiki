@@ -57,31 +57,16 @@ Variabler som används: **UID** och **title**. (Vilken användare som gör blogg
 
 _skapaInlagg:_
 ```php
-1.  
-2. 
-3.  
+1.  $blogID= $_POST['BID'];
+2.  $title= $_POST['title'];
+3.  $innehall= $_POST['innehall'];
+4.  $date= date("Y-m-d H:i");
+5.   $sql= "INSERT INTO blogginlagg(bloggId, titel, innehall, datum) VALUES ('$blogID','$title','$innehall','$date')";
 ```
 Variabler som används: **BID** och **title**.
 
 
 För att kunna använda blogginlägg funktionen som skickar blogginlägg data till databasen, så måste man mata in (BID (blogg ID för bloggen som inlägget skall läggas in på),titel på inlägg).
-
-_skapaTextruta:_
-```php
-1.  
-2. 
-3.  
-```
-Variabler som används: **IID**, **BID**, **rubrik**, **text** och **ordning**.
-
-
-_skapaBildruta:_
-```php
-1.  
-2. 
-3.  
-```
-Variabler som används: **IID**, **BID**, **bild** och **ordning**.
 
 
 _skapaKommentar:_
@@ -95,15 +80,16 @@ _skapaKommentar:_
 Variabler som används: **UID**, **IID**, **text** och **heirarchyID**. (användaren som kommenterar, Inlägget som kommentaren kommenteras på, kommentarstext, HierarchyID är id’t på kommentaren som man svarar på. Om HierarchyID = 0 är det kommenterat på inlägget. Annars tillhör det en kommentar.)
 
 
-_sattaOrdning:_
+_flaggaBlogg_:
 ```php
-1.  
-2. 
-3.  
+1.	$Bloggid = $_POST['bloggid']; 
+2.	$anvandarId = $_POST['anvandarID'];  
+3.	$flagga = "INSERT INTO flaggadblogg(anvandarId, bloggId) VALUES ('{$anvandarId}', '{$Bloggid}')";
+4.      $redan_flaggat = mysqli_query($conn, "SELECT anvandarId FROM flaggadblogg WHERE anvandarId='$anvandarId' AND
+5.      bloggId='$Bloggid'");
+6.      $avflagga = "DELETE FROM flaggadblogg WHERE anvandarId='$anvandarId' AND bloggId='$Bloggid'";
 ```
-Variabler som används: EJ DOKUMENTERAD.
-
-
+variabler som används: **bloggid** och **anvandarID**. funktionen tar reda på om användaren redan har flaggat bloggen, och om den har det så händer inget. 
 ### Redigera
 Funktionen redigera är uppdelad i fyra separata funktioner:
 
@@ -144,6 +130,13 @@ _redigeraInlagg_:
 ```
 Variabler som används: **IID** och **titel**.
 
+_privatiseraBlogg_:
+```php
+1.	$Bid = $_POST['bloggid'];  
+2.	$privat = $_POST['privat'];  
+3.	$uppdateraBlogg = "UPDATE tjanst SET privat = '{$privat}' WHERE id = $Bid "; 
+```
+Variabler som används: **bloggid** och **privat**. privat är antingen 1 eller 0 (true eller false/ja eller nej). Denna funktion kan alltså både privatisera eller avprivatisera en blogg beroende på vilka värden man skickar med.
 
 ### Ta bort
 Funktionen för att ta bort är uppdelad i fyra separata funktioner:
