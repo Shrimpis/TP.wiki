@@ -7,7 +7,7 @@
 Om endast **anvandare **är set så vissas alla bloggar för den användaren.
 innehåller information om användaren och en array som heter **bloggar**. denna array visar endast **id**, om den är **privat **och **titel **på bloggen.
 
-Om **anvandare **och **blogg **är set så visas titeln och alla inlägg.
+Om **anvandare**och **blogg**är set så visas titeln och alla inlägg.
 innehåller information på användaren och bloggen som är vald.
 
 Om **anvandare**, **blogg**och **inlagg**är set så visas allt i det inlägget.
