@@ -85,8 +85,7 @@ _flaggaBlogg_:
 1.	$Bloggid = $_POST['bloggid']; 
 2.	$anvandarId = $_POST['anvandarID'];  
 3.	$flagga = "INSERT INTO flaggadblogg(anvandarId, bloggId) VALUES ('{$anvandarId}', '{$Bloggid}')";
-4.      $redan_flaggat = mysqli_query($conn, "SELECT anvandarId FROM flaggadblogg WHERE anvandarId='$anvandarId' AND
-5.      bloggId='$Bloggid'");
+4.      $redan_flaggat = mysqli_query($conn, "SELECT anvandarId FROM flaggadblogg WHERE anvandarId='$anvandarId' AND bloggId='$Bloggid'");
 
 ```
 variabler som används: **bloggid** och **anvandarID**. funktionen tar reda på om användaren redan har flaggat bloggen, och om den har det så händer inget. 
