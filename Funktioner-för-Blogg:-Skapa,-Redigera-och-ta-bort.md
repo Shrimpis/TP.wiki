@@ -87,9 +87,20 @@ _flaggaBlogg_:
 3.	$flagga = "INSERT INTO flaggadblogg(anvandarId, bloggId) VALUES ('{$anvandarId}', '{$Bloggid}')";
 4.      $redan_flaggat = mysqli_query($conn, "SELECT anvandarId FROM flaggadblogg WHERE anvandarId='$anvandarId' AND
 5.      bloggId='$Bloggid'");
-6.      $avflagga = "DELETE FROM flaggadblogg WHERE anvandarId='$anvandarId' AND bloggId='$Bloggid'";
+
 ```
 variabler som används: **bloggid** och **anvandarID**. funktionen tar reda på om användaren redan har flaggat bloggen, och om den har det så händer inget. 
+
+_flaggaKommentar_:
+```php
+1.	$komid = $_POST['kommentarsid']; 
+2.	$anvandarId = $_POST['anvandarID'];  
+3.	$flagga = "INSERT INTO flaggadkommentar(anvandarId, kommentarId) VALUES ('{$anvandarId}', '{$komid}')";
+4.      $redan_flaggat = mysqli_query($conn, "SELECT anvandarId FROM flaggadkommentar WHERE anvandarId='$anvandarId' AND kommentarId='$komid'");
+
+```
+variabler som används: **kommentarsid** och **anvandarID**. funktionen tar reda på om användaren redan har flaggat kommentaren, och om den har det så händer inget. Precis som flaggaBlogg men med kommentar.
+
 ### Redigera
 Funktionen redigera är uppdelad i fyra separata funktioner:
 
