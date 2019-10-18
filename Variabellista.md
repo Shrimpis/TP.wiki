@@ -1,3 +1,9 @@
+#### **OBS:** Utdaterad, bör uppdateras.
+
+
+***
+
+
 |Variabel   |Beskrivning   |
 |-----------|--------------|
 |UID|Unika ID för en användare.|
