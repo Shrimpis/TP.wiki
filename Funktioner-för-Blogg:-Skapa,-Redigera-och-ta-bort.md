@@ -17,7 +17,7 @@ Varje funktion namnges enlig följande standard i sin respektive PHP-fil (skapa.
 
 ```
 
-Funktionerna anropas via en URL med hjälp av en switch-case som kollar efter vilken funktion, _f_, som anropas:
+Funktionerna anropas via en URL med hjälp av en switch-case som kollar efter vilken funktion, _funktion_, som anropas:
 ```php
 1.	switch($_POST['funktion']) {  
 2.	    case 'tabortBlogg':  
@@ -41,7 +41,7 @@ Funktionerna anropas via en URL med hjälp av en switch-case som kollar efter vi
 Först måste funktionen väljas mellan _skapa.php_, _redigera.php_ och _tabort.php_. Därefter ska funktionens uppgift i t.ex. tabort.php väljas, alltså om man vill ta bort en blogg, kommentar eller ett inlägg osv. Till sist så måste variablerna som funktionen kräver skrivas i anropet. Dessa separeras med &-tecknet. 
 
 Exempel på ett anrop:
-localhost/tp/funktioner/**tabort.php**?**funktion**=**tabortBlogg**&BID=5
+localhost/tp/Blogg/funktioner/**tabort.php**?**funktion**=**tabortBlogg**&BID=5
 
 ### Skapa
 Funktionen skapa är uppdelad i flera separata funktioner:
