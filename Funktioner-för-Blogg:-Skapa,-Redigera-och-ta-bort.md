@@ -23,13 +23,13 @@ Funktionerna anropas via en URL med hjälp av en switch-case som kollar efter vi
 2.	    case 'tabortBlogg':  
 3.	        tabortBlogg();  
 4.	        break;  
-5.	    case 'tabortInlagg';  
+5.	    case 'tabortInlagg':  
 6.	        tabortInlagg();  
 7.	        break;  
-8.	    case 'tabortKommentar';  
+8.	    case 'tabortKommentar':  
 9.	        tabortKommentar();  
 10.	        break;  
-11.	    case 'tabortTextruta';  
+11.	    case 'tabortTextruta':  
 12.	        tabortTextruta();  
 13.	        break;  
 14.	    default:  
