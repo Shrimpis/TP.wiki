@@ -151,25 +151,14 @@ _redigeraKommentar_:
 ```
 Variabler som används: **kommentarId** och **text**.
 
-
-_redigeraTextruta_:
-```php
-1.	$RID = $_POST['RID'];  
-2.	$text = $_POST['text'];  
-3.	$ordning = $_POST['ordning'];  
-4.	$sql = "UPDATE textruta SET text = '{$text}' WHERE RID = $RID";  
-5.	$sql2 = "UPDATE rutor SET ordning = $ordning WHERE RID = $RID";  
-```
-Variabler som används: **RID**, **text** och **ordning**.
-
-
 _redigeraInlagg_:
 ```php
-1.	$IID = $_GET['IID'];  
+1.	$inlaggsId = $_POST['inlaggsId']; 
 2.	$title = $_GET['titel'];  
-3.	$sql = "UPDATE blogginlagg SET title = '{$title}' WHERE IID = $IID";  
+3.      $innehall = $_POST['innehall'];
+4.	$uppdateraInlagg = "UPDATE blogginlagg SET titel = '{$title}', innehall = '{$innehall}' WHERE id = $inlaggsId "; 
 ```
-Variabler som används: **IID** och **titel**.
+Variabler som används: **inlagssId** och **titel**.
 
 _privatiseraBlogg_:
 ```php
@@ -179,31 +168,25 @@ _privatiseraBlogg_:
 ```
 Variabler som används: **bloggid** och **privat**. privat är antingen 1 eller 0 (true eller false/ja eller nej). Denna funktion kan alltså både privatisera eller avprivatisera en blogg beroende på vilka värden man skickar med.
 
+_censureraKommentar_:
+```php
+1.	$id = $_POST['id'];   
+2.	$sql= "UPDATE kommentar SET censurerad = '1' WHERE id = $id ";
+```
+Variabler som används: **id**. id är kommentarsId. Om kommentaren redan är censurerad avcensureras den. Denna funktion kan alltså både censurera eller avcensurera
 ### Ta bort
 Funktionen för att ta bort är uppdelad i fyra separata funktioner:
 
 _tabortBlogg_:
 ```php
-1.	$BID = mysqli_real_escape_string($conn, $_POST['BID']);  
-2.	    $sql = "DELETE FROM blogg WHERE BID='{$BID}'";  
-3.	    $sql2 = "DELETE FROM blogginlagg WHERE BID='{$BID}'";  
-4.	  
-5.	    $IIDarray = ($conn->query("SELECT IID from blogginlagg where BID ='{$BID}'"));  
-6.	      
-7.	    while($row = $IIDarray->fetch_assoc()){  
-8.	        $IID= $row['IID'];  
-9.	          
-10.	        $sql3="DELETE FROM textruta WHERE IID=$IID";  
-11.	        $sql4="DELETE FROM rutor WHERE IID=$IID";  
-12.	        $sql5="DELETE FROM kommentar WHERE IID=$IID";  
-13.	          
-14.	        $conn->query($sql3);  
-15.	        $conn->query($sql4);  
-16.	        $conn->query($sql5);  
-17.	          
-18.	    }  
+1.	$bloggId = $_POST['bloggId'];
+2.	    $delTjanst = "DELETE FROM tjanst WHERE id='{$bloggId}'";  
+3.	    $delBlogg = "DELETE FROM blogg WHERE tjanstId='{$bloggId}'";
+4.	    $delInlagg = "DELETE FROM blogginlagg WHERE bloggId='{$bloggId}'";
+5.	    $IIDarray = ($conn->query("SELECT id FROM blogginlagg WHERE bloggId ='{$bloggId}'"));
+6.	    $delKommentar="DELETE FROM kommentar WHERE inlaggId=$inlaggsId";
 ```
-Variabler som används: **BID**.
+Variabler som används: **bloggId**. Denna funktion tarbort bloggen, alla dess blogginlägg, alla kommentarer på de blogginläggen och gillningar.
 
 
 _tabortInlagg_:
