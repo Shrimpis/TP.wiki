@@ -36,22 +36,34 @@ Varje funktion namnges enlig följande standard i sin respektive PHP-fil (skapa.
 
 Funktionerna anropas via en URL med hjälp av en switch-case som kollar efter vilken funktion, _funktion_, som anropas:
 ```php
-1.	switch($_POST['funktion']) {  
-2.	    case 'tabortBlogg':  
-3.	        tabortBlogg();  
-4.	        break;  
-5.	    case 'tabortInlagg':  
-6.	        tabortInlagg();  
-7.	        break;  
-8.	    case 'tabortKommentar':  
-9.	        tabortKommentar();  
-10.	        break;  
-11.	    case 'tabortTextruta':  
-12.	        tabortTextruta();  
-13.	        break;  
-14.	    default:  
-15.	        echo "ERROR: Något fel med URL-parametrarna för din begäran. Kontrollera dokumentationen.";  
-16.	    }  
+1.	        switch ($_POST['funktion']) {
+2.            case 'skapaBlogg':
+3.                skapaBlogg();
+4.               break;
+5.            case 'skapaInlagg':
+6.                skapaInlagg();
+7.                break;
+8.            case 'skapaKommentar':
+9.                skapaKommentar();
+10.               break;
+11.           case 'skapaSokning':
+12.               skapaSokning();
+13.               break;
+14.           case 'gillaInlagg':
+15.               gillaInlagg();
+16.               break;
+17.           case 'flaggaBlogg':
+18.               flaggaBlogg();
+19.               break;
+20.           case 'flaggaKommentar':
+21.               flaggaKommentar();
+22.               break;
+23.           case 'sokfalt':
+24.               sokFalt();
+25.               break;
+26.           default:
+27.               echo "ERROR: Något fel med URL-parametrarna för din begäran. Kontrollera dokumentationen.";
+28.       }
 ```
 
 ### Hur man gör ett anrop
