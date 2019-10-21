@@ -88,13 +88,13 @@ Variabler som används: **anvandarId** och **Title**. (Vilken användare som gö
 
 _skapaInlagg:_
 ```php
-1.  $blogID= $_POST['BID'];
+1.  $bloggID= $_POST['bloggId'];
 2.  $title= $_POST['title'];
 3.  $innehall= $_POST['innehall'];
 4.  $date= date("Y-m-d H:i");
-5.   $sql= "INSERT INTO blogginlagg(bloggId, titel, innehall, datum) VALUES ('$blogID','$title','$innehall','$date')";
+5.  $sql= "INSERT INTO blogginlagg(bloggId, titel, innehall, datum) VALUES ('$bloggID','$title','$innehall','$date')";
 ```
-Variabler som används: **BID** och **title**.
+Variabler som används: **bloggId**,**innehall** och **title**.
 
 
 För att kunna använda blogginlägg funktionen som skickar blogginlägg data till databasen, så måste man mata in (BID (blogg ID för bloggen som inlägget skall läggas in på),titel på inlägg).
@@ -102,13 +102,13 @@ För att kunna använda blogginlägg funktionen som skickar blogginlägg data ti
 
 _skapaKommentar:_
 ```php
-1.	$UID = mysqli_real_escape_string($conn, $_POST['UID']);
-2.	$IID = mysqli_real_escape_string($conn, $_POST['IID']);  
+1.	$anvandarId = mysqli_real_escape_string($conn, $_POST['anvandarId']);
+2.	$inlaggsId = mysqli_real_escape_string($conn, $_POST['inlaggsId']);  
 3.	$text = mysqli_real_escape_string($conn, $_POST['text']);
 4.	$hierarchyID = mysqli_real_escape_string($conn, $_POST['hierarchyID']);  
-5.	$skapaKommentar = "INSERT INTO kommentar (UID, IID, text, hierarchyID) VALUES ('$UID', '$IID', '{$text}', '$hierarchyID')";  
+5.	$skapaKommentar = "INSERT INTO kommentar (anvandarId, inlaggId, hierarkiId, innehall) VALUES ('$anvandarId', '$inlaggsId', '$hierarchyID', '{$text}')"; 
 ```
-Variabler som används: **UID**, **IID**, **text** och **heirarchyID**. (användaren som kommenterar, Inlägget som kommentaren kommenteras på, kommentarstext, HierarchyID är id’t på kommentaren som man svarar på. Om HierarchyID = 0 är det kommenterat på inlägget. Annars tillhör det en kommentar.)
+Variabler som används: **anvandarId**, **inlaggsId**, **text** och **heirarchyID**. (användaren som kommenterar, Inlägget som kommentaren kommenteras på, kommentarstext, HierarchyID är id’t på kommentaren som man svarar på. Om HierarchyID = 0 är det kommenterat på inlägget. Annars tillhör det en kommentar.)
 
 
 _flaggaBlogg_:
