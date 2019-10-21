@@ -1,3 +1,14 @@
+### Innehållsförteckning
+* [Introduktion](https://github.com/Shrimpis/TP/wiki/Funktioner-f%C3%B6r-Blogg:-Skapa,-Redigera-och-ta-bort#introduktion)
+
+* * [Hur man gör ett anrop](https://github.com/Shrimpis/TP/wiki/Funktioner-f%C3%B6r-Blogg:-Skapa,-Redigera-och-ta-bort#hur-man-g%C3%B6r-ett-anrop)
+
+* [Skapa](https://github.com/Shrimpis/TP/wiki/Funktioner-f%C3%B6r-Blogg:-Skapa,-Redigera-och-ta-bort#skapa)
+
+* [Redigera](https://github.com/Shrimpis/TP/wiki/Funktioner-f%C3%B6r-Blogg:-Skapa,-Redigera-och-ta-bort#redigera)
+
+* [Ta bort](https://github.com/Shrimpis/TP/wiki/Funktioner-f%C3%B6r-Blogg:-Skapa,-Redigera-och-ta-bort#ta-bort)
+
 ### Introduktion
 Alla dessa funktioner är uppbyggda med hjälp av _function_ i PHP. 
 Varje funktion namnges enlig följande standard i sin respektive PHP-fil (skapa.php, redigera.php och tabort.php):
