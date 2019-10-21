@@ -133,11 +133,11 @@ Variabler som används: **BID** och **title**.
 
 _redigeraKommentar_:
 ```php
-1.	$KID = $_POST['KID'];  
+1.	$kommentarId = $_POST['kommentarId'];  
 2.	$text = $_POST['text'];  
-3.	$sql = "UPDATE kommentar SET text = '{$text}' WHERE KID = $KID";  
+3.	$sql = "UPDATE kommentar SET text = '{$text}' WHERE id = $kommentarId";  
 ```
-Variabler som används: **KID** och **text**.
+Variabler som används: **kommentarId** och **text**.
 
 
 _redigeraTextruta_:
