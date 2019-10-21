@@ -26,7 +26,7 @@ Varje funktion namnges enlig följande standard i sin respektive PHP-fil (skapa.
 6.	  
 7.	}  
 8.	  
-9.	function tabortTextruta(){  
+9.	function skapaKommentar(){  
 10.	  
 11.	}  
 
