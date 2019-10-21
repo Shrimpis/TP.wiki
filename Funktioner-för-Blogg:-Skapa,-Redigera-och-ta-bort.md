@@ -67,9 +67,9 @@ Funktionen skapa är uppdelad i flera separata funktioner:
 
 _skapaBlogg:_
 ```php
-1.	$UID = $_POST['anvandarId'];  
+1.	$anvandarId = $_POST['anvandarId'];  
 2.	$title = $_POST['Title'];  
-3.	$skapaBlogg = "INSERT INTO blogg(title,UID) VALUES('{$title}',$usrid)";  
+3.	$skapaBlogg = "INSERT INTO blogg(title,anvandarId) VALUES('{$title}',$usrid)";  
 ```
 Variabler som används: **anvandarId** och **Title**. (Vilken användare som gör bloggen, bloggtiteln)
 
