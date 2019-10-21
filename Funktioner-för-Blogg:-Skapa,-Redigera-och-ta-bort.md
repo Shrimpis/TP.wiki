@@ -138,9 +138,9 @@ _redigeraBlogg_:
 ```php
 1.	$bloggId = $_POST['bloggId'];  
 2.	$title = $_POST['titel'];  
-3.	$sql = "UPDATE blogg SET title = '{$title}' WHERE BID = $KID";
+3.	$sql = "UPDATE blogg SET title = '{$title}' WHERE BID = $bloggId";
 ```
-Variabler som används: **BID** och **title**.
+Variabler som används: **bloggId** och **title**.
 
 
 _redigeraKommentar_:
