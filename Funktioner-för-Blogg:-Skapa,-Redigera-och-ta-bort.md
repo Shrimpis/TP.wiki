@@ -3,6 +3,8 @@
 
   - [Hur man gör ett anrop](https://github.com/Shrimpis/TP/wiki/Funktioner-f%C3%B6r-Blogg:-Skapa,-Redigera-och-ta-bort#hur-man-g%C3%B6r-ett-anrop)
 
+  - [Felhantering](https://github.com/Shrimpis/TP/wiki/Funktioner-f%C3%B6r-Blogg:-Skapa,-Redigera-och-ta-bort#felhantering)
+
 * [Skapa](https://github.com/Shrimpis/TP/wiki/Funktioner-f%C3%B6r-Blogg:-Skapa,-Redigera-och-ta-bort#skapa)
 
 * [Redigera](https://github.com/Shrimpis/TP/wiki/Funktioner-f%C3%B6r-Blogg:-Skapa,-Redigera-och-ta-bort#redigera)
@@ -57,6 +59,8 @@ Först måste funktionen väljas mellan _skapa.php_, _redigera.php_ och _tabort.
 
 Exempel på ett anrop:
 localhost/tp/Blogg/funktioner/**tabort.php**?**funktion**=**tabortBlogg**&BID=5
+
+### Felhantering
 
 ### Skapa
 Funktionen skapa är uppdelad i flera separata funktioner:
