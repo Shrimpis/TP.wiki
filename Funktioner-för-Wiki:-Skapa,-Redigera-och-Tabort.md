@@ -39,7 +39,7 @@ Exempel på ett anrop:
 localhost/tp/funktioner/**tabort.php**?**funktion**=**tabortWiki**&wikiId=5
 
 ### Tabort
-Funktionen skapa är uppdelad i flera separata funktioner:
+Funktionen "tabort" är uppdelad i flera separata funktioner:
 
 _tabortWiki:_
 ```php
@@ -49,3 +49,10 @@ _tabortWiki:_
 4.      $delsida = "DELETE FROM wikisidor WHERE wikiId='{$wikiId}'"; 
 ```
 Variabler som används: **wikiId**. (Vilken wiki som skall tas bort) denna funktion tar bort wikin helt från systemet istället för att inaktivera den.
+
+_tabortWikiSida:_
+```php
+1.	$sidId = $_POST["sidId"];
+2.      $result = ($conn->query("SELECT * FROM wikisidor WHERE id = '{$sidId}'"));
+```
+Variabler som används: **sidId**. (Vilken sida på wikin som skall tas bort) denna funktion tar bort en sida från en wiki och lägger in den i sidhistoriken.
