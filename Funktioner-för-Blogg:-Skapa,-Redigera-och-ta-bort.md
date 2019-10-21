@@ -124,7 +124,7 @@ Funktionen redigera är uppdelad i fyra separata funktioner:
 
 _redigeraBlogg_:
 ```php
-1.	$BID = $_POST['BID'];  
+1.	$bloggId = $_POST['bloggId'];  
 2.	$title = $_POST['titel'];  
 3.	$sql = "UPDATE blogg SET title = '{$title}' WHERE BID = $KID";
 ```
