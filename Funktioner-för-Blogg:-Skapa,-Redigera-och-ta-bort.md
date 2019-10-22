@@ -191,26 +191,18 @@ Variabler som används: **bloggId**. Denna funktion tarbort bloggen, alla dess b
 
 _tabortInlagg_:
 ```php
-1.	$IID = mysqli_real_escape_string($conn, $_POST['IID']);  
-2.	$sql = "DELETE FROM blogginlagg WHERE IID='{$IID}'";  
-3.	$sql2 = "DELETE FROM rutor WHERE IID='{$IID}'";  
-4.	$sql3 = "DELETE FROM textruta WHERE IID='{$IID}'";  
-5.	$sql5="DELETE FROM kommentar WHERE IID=$IID";  
+1.	$inlaggsId = mysqli_real_escape_string($conn, $_POST['inlaggsId']);  
+2.	$delInlagg = "DELETE FROM blogginlagg WHERE id='{$inlaggsId}'";  
+3.	$delKommentar = "DELETE FROM kommentar WHERE inlaggId=$inlaggsId"; 
+4.      $delLike="DELETE FROM gillningar WHERE inlaggId=$inlaggsId";
 ```
-Variabler som används: **IID**.
+Variabler som används: **inlaggsId**.
 
 
 _tabortKommentar_:
 ```php
-1.	$KID = mysqli_real_escape_string($conn, $_POST['KID']);  
-2.	$sql = "DELETE FROM kommentar WHERE KID='{$KID}'";  
+1.	$kommentarId = mysqli_real_escape_string($conn, $_REQUEST['kommentarId']);
+2.	$sql = "DELETE FROM kommentar WHERE id in ($deleteID)";
 ```
-Variabler som används: **KID**.
+Variabler som används: **kommentarId**. Denna funktion tar bort kommentaren vars id skickas till den och alla kommentarer som svarade på den kommentaren och alla kommentarer som svarade på dem som svarade osv... tills alla kommentarer i den tråden är borttagna.
 
-
-_tabortTextruta_:
-```php
-1.	$RID = mysqli_real_escape_string($conn, $_POST['RID']);  
-2.	$sql = "DELETE FROM rutor WHERE RID='{$RID}'";  
-```
-Variabler som används: **RID**.
