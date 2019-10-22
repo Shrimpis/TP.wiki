@@ -2,7 +2,8 @@ För att kunna lägga till bilder på sidan måste du ha något som skickar det 
 
 Detta kan du gör genom att antingen göra en form med inputs t. ex
 
-`<form method="post" action="funktioner/skapaBilder.php">
+`
+<form method="post" action="funktioner/skapaBilder.php">
     <input type="file" name="file">
 </form>
 `
