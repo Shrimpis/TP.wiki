@@ -1,10 +1,24 @@
-Välkommen till TP wiki!
+### Välkommen till TP wiki
+
+Här kan du hitta allt möjligt skôj!
 
 ***
 
 
-Viktiga Länkar:
+**Funktioner för:**
 
-* [Funktioner för Blogg: Skapa, Redigera och ta bort](https://github.com/Shrimpis/TP/wiki/Funktioner-f%C3%B6r-Blogg:-Skapa,-Redigera-och-ta-bort)
+##### Blogg
+* [Blogg: Skapa, Redigera och ta bort](https://github.com/Shrimpis/TP/wiki/Funktioner-f%C3%B6r-Blogg:-Skapa,-Redigera-och-ta-bort)
+* [Blogg: Json](https://github.com/Shrimpis/TP/wiki/Funktioner-f%C3%B6r-Blogg:-JSON)
+* [BLogg: Visa blogg]()
 
+##### Wiki
+* [Wiki: Skapa, Redigera och ta bort](https://github.com/Shrimpis/TP/wiki/Funktioner-f%C3%B6r-Wiki:-Skapa,-Redigera-och-Tabort)
+* [Wiki: Json](https://github.com/Shrimpis/TP/wiki/Funktioner-f%C3%B6r-Wiki:-Json)
+* [Wiki: Visa Wiki](https://github.com/Shrimpis/TP/wiki/Funktioner-f%C3%B6r-visa-Wiki)
+
+**Övrigt:**
+
+* [Statuskoder](https://github.com/Shrimpis/TP/wiki/Statuskoder)
 * [Variabellista](https://github.com/Shrimpis/TP/wiki/Variabellista)
+* [Licensavtal](https://github.com/Shrimpis/TP/wiki/Licensavtal)
