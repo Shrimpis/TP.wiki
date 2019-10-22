@@ -1,6 +1,11 @@
 ### Innehållsförteckning
 * [Introduktion](#introduktion)
-* [De vanligaste svaren som kan uppstå]()
+* [De vanligaste svaren som kan uppstå](#de-vanligaste-svaren-som-kan-uppstå)
+  - [200 (OK)](#201-ok)
+  - [201 (Created)](#201-created)
+  - [202 (Accepted)](#202-accepted)
+  - [204 (No Content)](#204-no-content)
+  - [400 (Bad Request)](#400-bad-request)
 
 
 ***
