@@ -1,9 +1,3 @@
-#### **OBS:** Utdaterad, bör uppdateras.
-
-
-***
-
-
 |Variabel   |Beskrivning   |
 |-----------|--------------|
 |funktion|Identifierar vilken funktion som måste kallas.|
