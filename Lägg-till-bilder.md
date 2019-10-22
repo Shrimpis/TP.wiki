@@ -2,11 +2,12 @@ För att kunna lägga till bilder på sidan måste du ha något som skickar det 
 
 Detta kan du gör genom att antingen göra en form med inputs t. ex
 
-`
+```html
 <form method="post" action="funktioner/skapaBilder.php">
     <input type="file" name="file">
 </form>
-`
+```
+
 bara JPG, PNG, GIF och JPEG är godkända bild typer som tjänsten godtar
 
 Max bild storlek är 500 000 kilobyte
