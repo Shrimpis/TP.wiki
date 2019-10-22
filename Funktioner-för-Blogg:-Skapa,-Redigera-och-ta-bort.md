@@ -72,7 +72,29 @@ Först måste funktionen väljas mellan _skapa.php_, _redigera.php_ och _tabort.
 Exempel på ett anrop:
 localhost/tp/Blogg/funktioner/**tabort.php**?**funktion**=**tabortBlogg**&BID=5
 
+
 ### Felhantering
+Varje funktion returnerar antingen ett svar eller ett felmeddelande i form av ett JSON-objekt. Nedan finns ett exempel på ett svar. JSON-objektet består av fyra *keys* som har var sitt *value*. Först i svaret finns en statuskod, här är den *202* som står för att funktionen har accepterats korrekt utan problem, sedan *status* som beskriver statuskoden kortfattat, därefter kommer *msg* som beskriver vad funktionen har gjort. Till sist så kommer de värden som har matats in att visas i en *array* , här visas de under *comment*.
+
+Ett felmeddelande fungerar på samma sätt, den enda skillnaden är att koden inte är 2xx. För mer information om statuskoder se [här](https://github.com/Shrimpis/TP/wiki/Statuskoder).
+
+
+```php
+1.  if(mysqli_query($conn, $sql)){
+2.  $tabortKommentarJson = array(
+3.  	'code'=> '202',
+4.  	'status'=> 'Accepted',
+5.  	'msg' => 'Comment deleted',
+6.  	'comment' => array(
+7.  	'commentid'=>$kommentarId
+8.  	)
+9.  );
+10.
+11.  echo json_encode($tabortKommentarJson);
+
+```
+
+
 
 ### Skapa
 Funktionen skapa är uppdelad i flera separata funktioner:
