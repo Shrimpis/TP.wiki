@@ -67,3 +67,12 @@ _hidewiki:_
 3.	else if($dolt==1){$conn->query("UPDATE wiki SET dolt=0 WHERE tjanstId = '{$wikiId}'");}
 ```
 Variabler som används: **wikiId**. (Vilken wiki som skall döljas) denna funktion döljer wikin, den tar inte bort något.
+
+
+_hideWikiSida:_
+```php
+1.	$id = $_POST['id']; 
+2.	if($dolt==0){$conn->query("UPDATE wikisidor SET dolt=1 WHERE id = '{$id}'");}
+3.	else if($dolt==1){$conn->query("UPDATE wikisidor SET dolt=0 WHERE id = '{$id}'");}
+```
+Variabler som används: **id**. (Vilken wiki sida som skall döljas) denna funktion döljer wiki sidan, den tar inte bort något.
