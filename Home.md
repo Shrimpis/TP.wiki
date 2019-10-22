@@ -17,6 +17,11 @@ Här kan du hitta allt möjligt skôj!
 * [Wiki: Json](https://github.com/Shrimpis/TP/wiki/Funktioner-f%C3%B6r-Wiki:-Json)
 * [Wiki: Visa Wiki](https://github.com/Shrimpis/TP/wiki/Funktioner-f%C3%B6r-visa-Wiki)
 
+##### Kalender
+* [Kalender: Skapa, Redigera och ta bort]()
+* [Kalender: Json]()
+* [Kalender: Visa Wiki]()
+
 **Övrigt:**
 
 * [Statuskoder](https://github.com/Shrimpis/TP/wiki/Statuskoder)
