@@ -56,3 +56,14 @@ _tabortWikiSida:_
 2.      $result = ($conn->query("SELECT * FROM wikisidor WHERE id = '{$sidId}'"));
 ```
 Variabler som används: **sidId**. (Vilken sida på wikin som skall tas bort) denna funktion tar bort en sida från en wiki och lägger in den i sidhistoriken.
+
+### redigera
+Funktionen "redigera" är uppdelad i flera separata funktioner:
+
+_hidewiki:_
+```php
+1.	$wikiId = $_POST['wikiId']; 
+2.	if($dolt==0){$conn->query("UPDATE wiki SET dolt=1 WHERE tjanstId = '{$wikiId}'");}
+3.	else if($dolt==1){$conn->query("UPDATE wiki SET dolt=0 WHERE tjanstId = '{$wikiId}'");}
+```
+Variabler som används: **wikiId**. (Vilken wiki som skall döljas) denna funktion döljer wikin, den tar inte bort något.
