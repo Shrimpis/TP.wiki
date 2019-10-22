@@ -108,6 +108,9 @@ Ett felmeddelande fungerar på samma sätt, den enda skillnaden är att koden in
 
 ```
 
+Svaret på denna funktion kommer att se ut så här:
+
+**{"code":"202","status":"Accepted","msg":"Comment deleted","comment":{"commentid":"1"}}**
 
 
 ### Skapa
