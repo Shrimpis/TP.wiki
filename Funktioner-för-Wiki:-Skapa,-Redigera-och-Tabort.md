@@ -48,8 +48,7 @@ _nekauppdatering:_
 3.      $its_reason_then = $_POST['reason'];
 4.	$nekaUppdatering = "INSERT INTO nekadwikiuppdatering(sidId, bidragsgivare, nekadAv, titel, innehall, anledning, datum) VALUES('$sidID', '$badcontributor', '$denying_me_the_rank_of_master', '{$titel}', '{$innehall}', '{$its_reason_then}', '$datum')";
 ```
-Variabler som används: **wikiId**. (Vilken wiki som skall döljas) denna funktion döljer wikin, den tar inte bort något.
-
+Variabler som används: **sidId**, **denier** och **reason**. (Vilken uppdaterings som skall nekas) denna funktion lägger till en uppdatering i nekadeuppdateringar tabellen. Den tar inte bort dem helt.
 
 ### Tabort
 Funktionen "tabort" är uppdelad i flera separata funktioner:
