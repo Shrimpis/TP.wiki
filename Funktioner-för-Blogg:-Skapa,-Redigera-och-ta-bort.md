@@ -114,7 +114,7 @@ Ett felmeddelande fungerar på samma sätt, den enda skillnaden är att koden in
 Funktionen skapa är uppdelad i flera separata funktioner:
 
 _skapaBlogg:_
-```html
+```php
 1.	$anvandarId = $_POST['anvandarId'];  
 2.	$title = $_POST['Title'];  
 3.	$skapaBlogg = "INSERT INTO blogg(title,anvandarId) VALUES('{$title}',$usrid)";  
