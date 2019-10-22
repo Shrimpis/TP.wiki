@@ -69,10 +69,18 @@ _hidewiki:_
 Variabler som används: **wikiId**. (Vilken wiki som skall döljas) denna funktion döljer wikin, den tar inte bort något.
 
 
-_hideWikiSida:_
+_doljSida:_
 ```php
 1.	$id = $_POST['id']; 
-2.	if($dolt==0){$conn->query("UPDATE wikisidor SET dolt=1 WHERE id = '{$id}'");}
-3.	else if($dolt==1){$conn->query("UPDATE wikisidor SET dolt=0 WHERE id = '{$id}'");}
+2.	if($dolj==0){$conn->query("UPDATE wikisidor SET dolt=1 WHERE id = '{$id}'");}
+3.	else if($dolj==1){$conn->query("UPDATE wikisidor SET dolt=0 WHERE id = '{$id}'");}
 ```
 Variabler som används: **id**. (Vilken wiki sida som skall döljas) denna funktion döljer wiki sidan, den tar inte bort något.
+
+_lasaSida:_
+```php
+1.	$id = $_POST['id']; 
+2.	if($låsa==0){$conn->query("UPDATE wikisidor SET wikisidor.last=1 WHERE id = '{$id}'");}
+3.	else if($låsa==1){$conn->query("UPDATE wikisidor SET wikisidor.last=0 WHERE id = '{$id}'");}
+```
+Variabler som används: **id**. (Vilken wiki sida som skall låsas) denna funktion låser wiki sidan, den tar inte bort något.
