@@ -67,11 +67,25 @@ Funktionerna anropas via en URL med hjälp av en switch-case som kollar efter vi
 ```
 
 ### Hur man gör ett anrop
-Först måste funktionen väljas mellan _skapa.php_, _redigera.php_ och _tabort.php_. Därefter ska funktionens uppgift i t.ex. tabort.php väljas, alltså om man vill ta bort en blogg, kommentar eller ett inlägg osv. Till sist så måste variablerna som funktionen kräver skrivas i anropet. Dessa separeras med &-tecknet. 
+Först måste funktionen väljas mellan _skapa.php_, _redigera.php_ och _tabort.php_. Därefter ska funktionens uppgift i t.ex. tabort.php väljas, alltså om man vill ta bort en blogg, kommentar eller ett inlägg osv. Till sist så måste variablerna som funktionen kräver skrivas i anropet. Dessa separeras med &-tecknet.
 
 Exempel på ett anrop:
+
 localhost/tp/Blogg/funktioner/**tabort.php**?**funktion**=**tabortBlogg**&BID=5
 
+
+Nedan finns ett exempel på ett form som skapar en blogg:
+
+```php
+1.  <form action="funktioner/skapa.php" method="POST">
+2.  	<input type='hidden' name='funktion' value='skapaBlogg'/>
+3.	<input type='hidden' name='anvandarId' value='2'/>
+4.  	Bloggens namn<input type="text" name="Titel">
+5.  	<input type="submit" value="Skapa Blogg">
+6.  </form>
+
+```
+Här används _input type=hidden_ för att skicka med vilken funktion som man anropar, just nu så kommer funktionen _skapaBlogg_ i _skapa.php_ att anropas med _anvandarId_ och _titel_.
 
 ### Felhantering
 Varje funktion returnerar antingen ett svar eller ett felmeddelande i form av ett JSON-objekt. Nedan finns ett exempel på ett svar. JSON-objektet består av fyra *keys* som har var sitt *value*. Först i svaret finns en statuskod, här är den *202* som står för att funktionen har accepterats korrekt utan problem, sedan *status* som beskriver statuskoden kortfattat, därefter kommer *msg* som beskriver vad funktionen har gjort. Till sist så kommer de värden som har matats in att visas i en *array* , här visas de under *comment*.
@@ -100,7 +114,7 @@ Ett felmeddelande fungerar på samma sätt, den enda skillnaden är att koden in
 Funktionen skapa är uppdelad i flera separata funktioner:
 
 _skapaBlogg:_
-```php
+```html
 1.	$anvandarId = $_POST['anvandarId'];  
 2.	$title = $_POST['Title'];  
 3.	$skapaBlogg = "INSERT INTO blogg(title,anvandarId) VALUES('{$title}',$usrid)";  
