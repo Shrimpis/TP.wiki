@@ -38,6 +38,19 @@ Först måste funktionen väljas mellan _skapa.php_, _redigera.php_ och _tabort.
 Exempel på ett anrop:
 localhost/tp/funktioner/**tabort.php**?**funktion**=**tabortWiki**&wikiId=5
 
+### skapa
+Funktionen "skapa" är uppdelad i flera separata funktioner:
+
+_nekauppdatering:_
+```php
+1.	$sidID = $_POST['sidId'];
+2.	$denying_me_the_rank_of_master = $_POST['denier'];
+3.      $its_reason_then = $_POST['reason'];
+4.	$nekaUppdatering = "INSERT INTO nekadwikiuppdatering(sidId, bidragsgivare, nekadAv, titel, innehall, anledning, datum) VALUES('$sidID', '$badcontributor', '$denying_me_the_rank_of_master', '{$titel}', '{$innehall}', '{$its_reason_then}', '$datum')";
+```
+Variabler som används: **wikiId**. (Vilken wiki som skall döljas) denna funktion döljer wikin, den tar inte bort något.
+
+
 ### Tabort
 Funktionen "tabort" är uppdelad i flera separata funktioner:
 
