@@ -41,6 +41,16 @@ localhost/tp/funktioner/**tabort.php**?**funktion**=**tabortWiki**&wikiId=5
 ### skapa
 Funktionen "skapa" är uppdelad i flera separata funktioner:
 
+_skapaWiki:_
+```php
+1.	$userid = $_POST['anvandarId']; 
+2.      $title = $_POST['titel']; 
+3.	$skapaTjanst = "INSERT INTO tjanst(titel, anvandarId, privat) VALUES('{$title}',$userid,0)";
+4.      $skapaWiki = "INSERT INTO wiki(tjanstId) VALUES (". mysqli_insert_id($conn). ")";
+  	
+```
+Variabler som används: **sok**. (Vilken wiki sida som skall sökas efter) denna funktion söker efter wiki sidan.
+
 
 _skapaUppdatering:_
 ```php
