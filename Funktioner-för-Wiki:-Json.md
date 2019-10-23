@@ -13,11 +13,11 @@ detta ger **wiki** den innehåller **anvandarnamn**, **privat**, **titel** och e
                 xhttp.onreadystatechange = function() {
                 if (this.readyState == 4 && this.status == 200) {
                     var json=JSON.parse(this.responseText);
-                    console.log(json);
+                    console.log(json);//visar allt i json som en array.
                     console.log(json.titel);
                 }
                 };
-                xhttp.open("GET", "bloggjson.php?anvandare=1&blogg=1", true);
+                xhttp.open("GET", "bloggjson.php?anvandare=1", true);
                 xhttp.send();
      }
 
