@@ -145,3 +145,12 @@ _lasaSida:_
 3.	else if($låsa==1){$conn->query("UPDATE wikisidor SET wikisidor.last=0 WHERE id = '{$id}'");}
 ```
 Variabler som används: **id**. (Vilken wiki sida som skall låsas) denna funktion låser wiki sidan, den tar inte bort något.
+
+_privatiseraWiki_:
+```php
+1.	$WikiId = $_POST['WikiId']; 
+2.	$privat = $_POST['privat'];  
+3.      $result = $conn->query("SELECT * FROM Wiki where id= $WikiId ");
+4.	$uppdateraTjanst = "UPDATE tjanst SET privat = '{$privat}' WHERE id = $tjanstId ";
+```
+Variabler som används: **WikiId** och **privat**. privat är antingen 1 eller 0 (true eller false). Denna funktion kan alltså både privatisera eller avprivatisera en wiki beroende på vilka värden man skickar med.
