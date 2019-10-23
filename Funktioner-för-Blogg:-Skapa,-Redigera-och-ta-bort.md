@@ -170,6 +170,15 @@ _flaggaKommentar_:
 ```
 variabler som används: **kommentarsid** och **anvandarID**. funktionen tar reda på om användaren redan har flaggat kommentaren, och om den har det så händer inget. Precis som flaggaBlogg men med kommentar.
 
+
+_sokFalt:_
+```php
+1.	$sok = $_POST['sok']; 
+2.	mysqli_query($conn,"SELECT * FROM blogginlagg WHERE titel LIKE '%$sok%'");	
+```
+Variabler som används: **sok**. (Vilken blogg inlägg som skall sökas efter) denna funktion söker efter blogg inlägg.
+
+
 ### Redigera
 Funktionen redigera är uppdelad i fyra separata funktioner:
 
