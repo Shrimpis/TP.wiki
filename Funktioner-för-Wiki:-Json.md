@@ -17,7 +17,7 @@ detta ger **wiki** den innehåller **anvandarnamn**, **privat**, **titel** och e
                     console.log(json.titel);
                 }
                 };
-                xhttp.open("GET", "bloggjson.php?anvandare=1", true);
+                xhttp.open("GET", "wikijson.php?anvandare=1", true);
                 xhttp.send();
      }
 ```
