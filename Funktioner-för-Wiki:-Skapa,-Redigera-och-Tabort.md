@@ -81,6 +81,14 @@ _nekauppdatering:_
 ```
 Variabler som används: **sidId**, **denier** och **reason**. (Vilken uppdaterings som skall nekas) denna funktion lägger till en uppdatering i nekadeuppdateringar tabellen. Den tar inte bort dem helt.
 
+_sokFalt:_
+```php
+1.	$sok = $_POST['sok']; 
+2.	mysqli_query($conn,"SELECT * FROM wikisidor WHERE titel LIKE '%$sok%'");	
+```
+Variabler som används: **sok**. (Vilken wiki sida som skall sökas efter) denna funktion söker efter wiki sidan.
+
+
 ### Tabort
 Funktionen "tabort" är uppdelad i flera separata funktioner:
 
