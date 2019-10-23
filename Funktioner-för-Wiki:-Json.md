@@ -3,7 +3,11 @@
 ### url användning
 
 Wiki/json/wikijson.php?anvandare="id för användaren"
-detta ger **wiki** den innehåller **anvandarnamn**, **privat**, **titel** och en array som heter **sidor**. den innehåller **bidragsgivare**, **datum**, **godkantAv**, **godKantAvNamn**, **id**, **innehall** och **titel**
+detta ger **wiki** den innehåller **anvandarnamn**, **privat**, **titel** och en array som heter **sidor**. den innehåller **bidragsgivare**, **datum**, **godkantAv**, **godKantAvNamn**, **id**, **innehall** och **titel**.
+
+Wiki/json/sidversion.php?sidId="id för sidan"
+detta är för att visa alla **sidversioner** för en wiki sida.
+man får en arrary som innehåller **bidragsgivare**, **datum**, **godkantAv**, **id**, **innehall**, **id** och **titel**.
  
 ### exempel på hur man hämtar json från javascript
 ```js 
@@ -23,8 +27,6 @@ detta ger **wiki** den innehåller **anvandarnamn**, **privat**, **titel** och e
 ```
 
 
-Wiki/json/sidversion.php?sidId="id för sidan"
-detta är för att visa alla **sidversioner** för en wiki sida.
-man får en arrary som innehåller **bidragsgivare**, **datum**, **godkantAv**, **id**, **innehall**, **id** och **titel**.
+
 
 
