@@ -29,3 +29,11 @@ _skapaKalender:_
 3.	$skapatjanst = "INSERT INTO tjanst(anvandarId,titel,privat) VALUES($anvandarId,'{$titel}',1)"; 
 ```
 Variabler som används: **anvandarId** och **titel**. (Vilken användare som gör kalendern, kalendertiteln)
+
+_skapaKalendersida:_
+```php
+1.	$anvandarId = $_POST['anvandarId'];  
+2.	$kalenderId = $_POST['kalenderId'];
+3.	$skapasida = "INSERT INTO kalendersida(anvandarId,kalenderId) VALUES($anvandarId,$kalenderId)"; 
+```
+Variabler som används: **anvandarId** och **kalenderId**. (Vilken användare som gör kalendern, kalendern som sidan är kopplad till.)
