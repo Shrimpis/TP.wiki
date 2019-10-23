@@ -20,3 +20,12 @@ Varje funktion namnges enlig följande standard i sin respektive PHP-fil (skapa.
 
 
 ### Skapa
+Funktionen skapa är uppdelad i flera separata funktioner:
+
+_skapaKalender:_
+```php
+1.	$anvandarId = $_POST['anvandarId'];  
+2.	$titel = $_POST['titel']; 
+3.	$skapatjanst = "INSERT INTO tjanst(anvandarId,titel,privat) VALUES($anvandarId,'{$titel}',1)"; 
+```
+Variabler som används: **anvandarId** och **titel**. (Vilken användare som gör kalendern, kalendertiteln)
