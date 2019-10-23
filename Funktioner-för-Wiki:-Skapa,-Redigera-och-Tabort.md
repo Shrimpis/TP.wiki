@@ -41,6 +41,39 @@ localhost/tp/funktioner/**tabort.php**?**funktion**=**tabortWiki**&wikiId=5
 ### skapa
 Funktionen "skapa" är uppdelad i flera separata funktioner:
 
+
+_skapaUppdatering:_
+```php
+1.      $wikiId = $_POST['wikiId'];
+2.	$sidId = $_POST['sidId'];
+3.	$bidragsGivare = $_POST['bidragsgivare'];
+4.      $titel = $_POST['titel'];
+5.      $innehall= $post['innehall'];
+6.	if(($roll=="1" || $roll=="3") && $sidId==""){
+            $sql= "INSERT INTO wikisidor(wikiId, godkantAv, bidragsgivare, titel, innehall, datum) 
+            VALUES ('$wikiId','$bidragsGivare','$bidragsGivare', '$titel','$innehall','$date')";
+            $conn->query($sql);
+        }
+7.      else if(($roll=="1" || $roll=="3") && $sidId==$sidaId){
+            $sql= "UPDATE wikisidor SET godkantAv= '$bidragsGivare', bidragsgivare= '$bidragsGivare', 
+            titel='$titel',innehall='$innehall',datum='$date' WHERE id=$sidId";
+            $conn->query($sql);
+        }
+8.      else if(($roll!="1" || $roll!="3") && $sidId==""){
+            echo "hej1";
+            $sql= "INSERT INTO wikiuppdatering(wikiId, sidId, bidragsgivare, titel, innehall, datum) 
+            VALUES ('$wikiId','$sidId','$bidragsGivare', '$titel','$innehall','$date')";
+            $conn->query($sql);
+        }
+9.      else{
+            echo "inserted";
+            $sql= "INSERT INTO wikiuppdatering(wikiId, sidId, bidragsgivare, titel, innehall, datum) 
+            VALUES ('$wikiId','$sidId','$bidragsGivare', '$titel','$innehall','$date')";
+            $conn->query($sql);
+        }
+```
+Variabler som används: **wikiId**, **sidId**, **bidragsgivare**, **titel**, **innehall**. (Vilken sida id i en wiki som ska redigeras/ skapas) denna funktion skapar en uppdatering, om man är en Admin så skapar den en sida direkt, denn funktion redigerar wikiSidan om sidId finns redan, om man inte skriver något på sidId så skapar den en ny sidId = 0 (om man inte är en Admin), annars skapar den en ny sida. Den tar inte bort dem helt.
+
 _nekauppdatering:_
 ```php
 1.	$sidID = $_POST['sidId'];
