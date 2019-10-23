@@ -210,11 +210,12 @@ Variabler som används: **inlagssId** och **titel**.
 
 _privatiseraBlogg_:
 ```php
-1.	$Bid = $_POST['bloggid'];  
+1.	$bloggId = $_POST['bloggId'];  
 2.	$privat = $_POST['privat'];  
-3.	$uppdateraBlogg = "UPDATE tjanst SET privat = '{$privat}' WHERE id = $Bid "; 
+3.      $result = $conn->query("SELECT * FROM blogg where id= $bloggId ");
+4.	$uppdateraTjanst = "UPDATE tjanst SET privat = '{$privat}' WHERE id = $tjanstId ";
 ```
-Variabler som används: **bloggid** och **privat**. privat är antingen 1 eller 0 (true eller false/ja eller nej). Denna funktion kan alltså både privatisera eller avprivatisera en blogg beroende på vilka värden man skickar med.
+Variabler som används: **bloggid** och **privat**. privat är antingen 1 eller 0 (true eller false). Denna funktion kan alltså både privatisera eller avprivatisera en blogg beroende på vilka värden man skickar med.
 
 _censureraKommentar_:
 ```php
