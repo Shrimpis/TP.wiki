@@ -7,6 +7,9 @@ Här kan du hitta allt möjligt skôj!
 
 **Funktioner för:**
 
+##### API
+* [API: Hur man använder vår API](https://github.com/Shrimpis/TP/wiki/Funktioner-f%C3%B6r-API)
+
 ##### Blogg
 * [Blogg: Skapa, Redigera och ta bort](https://github.com/Shrimpis/TP/wiki/Funktioner-f%C3%B6r-Blogg:-Skapa,-Redigera-och-ta-bort)
 * [Blogg: Json](https://github.com/Shrimpis/TP/wiki/Funktioner-f%C3%B6r-Blogg:-JSON)
