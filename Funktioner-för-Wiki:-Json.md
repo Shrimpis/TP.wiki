@@ -21,7 +21,7 @@ detta ger **wiki** den innehåller **anvandarnamn**, **privat**, **titel** och e
                 xhttp.send();
      }
 ```
-
+e
 
 Wiki/json/sidversion.php?sidId="id för sidan"
 detta är för att visa alla sidversioner för en wiki sida.
