@@ -60,13 +60,11 @@ _skapaUppdatering:_
             $conn->query($sql);
         }
 8.      else if(($roll!="1" || $roll!="3") && $sidId==""){
-            echo "hej1";
             $sql= "INSERT INTO wikiuppdatering(wikiId, sidId, bidragsgivare, titel, innehall, datum) 
             VALUES ('$wikiId','$sidId','$bidragsGivare', '$titel','$innehall','$date')";
             $conn->query($sql);
         }
 9.      else{
-            echo "inserted";
             $sql= "INSERT INTO wikiuppdatering(wikiId, sidId, bidragsgivare, titel, innehall, datum) 
             VALUES ('$wikiId','$sidId','$bidragsGivare', '$titel','$innehall','$date')";
             $conn->query($sql);
