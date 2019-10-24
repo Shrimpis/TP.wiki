@@ -34,9 +34,19 @@ JavaScript filen anropas genom en html-fil med hjälp av en script-klämma.
 ### Funktionerna 
 
 Den viktigaste funktionen är init() och kallas på direkt när JavaScript filen laddas in.
+I init() läses en Json sträng in från wikijson.php samt kallas även createWiki().
 
-I createWiki() funktionen kallas alla andra funktioner som bygger upp wikin tillsammans.
 
+
+_createWiki():_
+```js
+1.    getTitel();
+2.    getAdmin();
+3.    for(let i = 0; i < jsonData.wiki.sidor.length; i++) {
+4.        getSida(i);
+5.    }
+```
+createWiki() kallar alla andra funktioner för att skapa hela wikin. Notera att getSida() kallas genom en for-loop för att skriva ut alla resultat som hittas ur Json strängen.
 
 
 _getTitel:_
@@ -72,14 +82,6 @@ getAdmin() hämtar användarnamnet på administratören till sidan, ägaren av s
 
 
 _getSida():_
-```js
-1.    for(let i = 0; i < jsonData.wiki.sidor.length; i++) {
-2.         getSida(i);
-3.    }
-
-```
-getSida() anropas genom en for-loop för att skriva ut alla resultat som Json strängen ger.
-
 ```js
 1.    let body = document.getElementById("sidaContainer");
 2.    let element = document.createElement("h4");
