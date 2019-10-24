@@ -49,7 +49,7 @@ _skapaWiki:_
 4.      $skapaWiki = "INSERT INTO wiki(tjanstId) VALUES (". mysqli_insert_id($conn). ")";
   	
 ```
-Variabler som används: **sok**. (Vilken wiki sida som skall sökas efter) denna funktion söker efter wiki sidan.
+Variablerna som använda när man skapar ett wiki är **anvandarId** och **titel**. Du skickar med dessa genom en POST och med det sätts vem som gjorde sidan samt vad titeln på sidan är.
 
 
 _skapaUppdatering:_
@@ -82,15 +82,6 @@ _skapaUppdatering:_
 ```
 Variabler som används: **wikiId**, **sidId**, **bidragsgivare**, **titel**, **innehall**. (Vilken sida id i en wiki som ska redigeras/ skapas) denna funktion skapar en uppdatering, om man är en Admin så skapar den en sida direkt, denn funktion redigerar wikiSidan om sidId finns redan, om man inte skriver något på sidId så skapar den en ny sidId = 0 (om man inte är en Admin), annars skapar den en ny sida. Den tar inte bort dem helt.
 
-_nekauppdatering:_
-```php
-1.	$sidID = $_POST['sidId'];
-2.	$denying_me_the_rank_of_master = $_POST['denier'];
-3.      $its_reason_then = $_POST['reason'];
-4.	$nekaUppdatering = "INSERT INTO nekadwikiuppdatering(sidId, bidragsgivare, nekadAv, titel, innehall, anledning, datum) VALUES('$sidID', '$badcontributor', '$denying_me_the_rank_of_master', '{$titel}', '{$innehall}', '{$its_reason_then}', '$datum')";
-```
-Variabler som används: **sidId**, **denier** och **reason**. (Vilken uppdaterings som skall nekas) denna funktion lägger till en uppdatering i nekadeuppdateringar tabellen. Den tar inte bort dem helt.
-
 _sokFalt:_
 ```php
 1.	$sok = $_POST['sok']; 
@@ -121,7 +112,16 @@ Variabler som används: **sidId**. (Vilken sida på wikin som skall tas bort) de
 ### redigera
 Funktionen "redigera" är uppdelad i flera separata funktioner:
 
-_hidewiki:_
+_nekauppdatering:_
+```php
+1.	$sidID = $_POST['sidId'];
+2.	$nekadAv = $_POST['nekadAv'];
+3.      $anledning = $_POST['anledning'];
+4.	$nekaUppdatering = "INSERT INTO nekadwikiuppdatering(sidId, bidragsgivare, nekadAv, titel, innehall, anledning, datum) VALUES('$sidID', '$bidragsgivare', '$nekadAv', '{$titel}', '{$innehall}', '{$anledning}', '$datum')";
+```
+Variabler som används: **sidId**, **nekadAv** och **anledning**. (Vilken uppdaterings som skall nekas) denna funktion lägger till en uppdatering i nekadeuppdateringar tabellen. Den tar inte bort dem helt.
+
+_doljwiki:_
 ```php
 1.	$wikiId = $_POST['wikiId']; 
 2.	if($dolt==0){$conn->query("UPDATE wiki SET dolt=1 WHERE tjanstId = '{$wikiId}'");}
@@ -130,7 +130,7 @@ _hidewiki:_
 Variabler som används: **wikiId**. (Vilken wiki som skall döljas) denna funktion döljer wikin, den tar inte bort något.
 
 
-_doljSida:_
+_doljWikiSida:_
 ```php
 1.	$id = $_POST['id']; 
 2.	if($dolj==0){$conn->query("UPDATE wikisidor SET dolt=1 WHERE id = '{$id}'");}
@@ -141,8 +141,8 @@ Variabler som används: **id**. (Vilken wiki sida som skall döljas) denna funkt
 _lasaSida:_
 ```php
 1.	$id = $_POST['id']; 
-2.	if($låsa==0){$conn->query("UPDATE wikisidor SET wikisidor.last=1 WHERE id = '{$id}'");}
-3.	else if($låsa==1){$conn->query("UPDATE wikisidor SET wikisidor.last=0 WHERE id = '{$id}'");}
+2.	if($lasa==0){$conn->query("UPDATE wikisidor SET wikisidor.last=1 WHERE id = '{$id}'");}
+3.	else if($lasa==1){$conn->query("UPDATE wikisidor SET wikisidor.last=0 WHERE id = '{$id}'");}
 ```
 Variabler som används: **id**. (Vilken wiki sida som skall låsas) denna funktion låser wiki sidan, den tar inte bort något.
 
