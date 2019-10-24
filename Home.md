@@ -13,7 +13,7 @@ Här kan du hitta allt möjligt skôj!
 ##### Blogg
 * [Blogg: Skapa, Redigera och ta bort](https://github.com/Shrimpis/TP/wiki/Funktioner-f%C3%B6r-Blogg:-Skapa,-Redigera-och-ta-bort)
 * [Blogg: Json](https://github.com/Shrimpis/TP/wiki/Funktioner-f%C3%B6r-Blogg:-JSON)
-* [Blogg: Visa blogg]()
+* [Blogg: Visa blogg](https://github.com/Shrimpis/TP/wiki/Funktioner-f%C3%B6r-visa-Blogg)
 
 ##### Wiki
 * [Wiki: Skapa, Redigera och ta bort](https://github.com/Shrimpis/TP/wiki/Funktioner-f%C3%B6r-Wiki:-Skapa,-Redigera-och-Tabort)
