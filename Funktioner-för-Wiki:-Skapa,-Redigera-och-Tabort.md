@@ -1,3 +1,4 @@
+
 ### Introduktion
 Alla dessa funktioner är uppbyggda med hjälp av _function_ i PHP. 
 Varje funktion namnges enlig följande standard i sin respektive PHP-fil (skapa.php, redigera.php och tabort.php):
@@ -112,45 +113,68 @@ Variabler som används: **sidId**. (Vilken sida på wikin som skall tas bort) de
 ### redigera
 Funktionen "redigera" är uppdelad i flera separata funktioner:
 
+_godkannUppdatering:_
+```php
+1. $uppdateringId = $_POST['uppdateringid'];
+2. $sidId = $_POST['sidId'];
+3. $godkantAv = $_POST['godkantAv'];
+4. if($sidId != 0){
+$skickaVersion = "INSERT  INTO sidversion(sidId, godkantAv, bidragsgivare, titel, innehall, datum) VALUES((SELECT id FROM wikisidor WHERE id =  $sidId),
+(SELECT godkantAv FROM wikisidor WHERE id =  $sidId), (SELECT bidragsgivare FROM wikisidor WHERE id =  $sidId), (SELECT titel FROM wikisidor WHERE id =  $sidId),
+(SELECT innehall FROM wikisidor WHERE id =  $sidId), (SELECT datum FROM wikisidor WHERE id =  $sidId))";
+
+$uppdateraSida = "UPDATE wikisidor SET godkantAv =  $godkantAv, bidragsgivare = (SELECT bidragsgivare FROM wikiuppdatering WHERE id =  $uppdateringId),
+titel = (SELECT titel FROM wikiuppdatering WHERE id =  $uppdateringId), innehall = (SELECT innehall FROM wikiuppdatering WHERE id =  $uppdateringId),
+datum = (SELECT datum FROM wikiuppdatering WHERE id =  $uppdateringId) WHERE id =  $sidId";
+
+$taBortUppdatering = "DELETE  FROM wikiuppdatering WHERE id =  $sidId";
+
+5. else  if($sidId == 0){
+$nyWikiSida = "INSERT INTO wikisidor(wikiId, godkantAv, bidragsgivare, titel, innehall, datum) VALUES((SELECT wikiId FROM wikiuppdatering WHERE id =  $uppdateringId),
+$godkantAv, (SELECT bidragsgivare FROM wikiuppdatering WHERE id =  $uppdateringId), (SELECT titel FROM wikiuppdatering WHERE id =  $uppdateringId),
+(SELECT innehall FROM wikiuppdatering WHERE id =  $uppdateringId), (SELECT datum FROM wikiuppdatering WHERE id =  $uppdateringId))";
+```
+Variablerna som används är **uppdateringid**, **sidId** och **godkantAv**. Denna funktion bestämmer om en uppdatering som en användare har gjort godkänns och blir den aktuella sidan eller skapar en helt ny sida. Om sidId kommer upp som **0** så räknas uppdateringen som att en användare vill skapa en ny sida på ett wiki. Om sidId har ett värde över noll så är uppdateringen en ny version av en sida. Om dessa godkänns av en admin/superadmin så kommer uppdateringen gå igenom och antingen uppdatera den respektive sidan(Den före detta sidan flyttas till sidversion och sidan uppdateras samt uppdateringen tas bort från uppdateringstabellen). Om en ny sida skapas så blir den bara en helt ny sida i sidtabellen och uppdateringen tas bort från uppdateringstabellen.
+
 _nekauppdatering:_
 ```php
-1.	$sidID = $_POST['sidId'];
-2.	$nekadAv = $_POST['nekadAv'];
-3.      $anledning = $_POST['anledning'];
-4.	$nekaUppdatering = "INSERT INTO nekadwikiuppdatering(sidId, bidragsgivare, nekadAv, titel, innehall, anledning, datum) VALUES('$sidID', '$bidragsgivare', '$nekadAv', '{$titel}', '{$innehall}', '{$anledning}', '$datum')";
+5.	$sidID = $_POST['sidId'];
+6.	$nekadAv = $_POST['nekadAv'];
+7.      $anledning = $_POST['anledning'];
+8.	$nekaUppdatering = "INSERT INTO nekadwikiuppdatering(sidId, bidragsgivare, nekadAv, titel, innehall, anledning, datum) VALUES('$sidID', '$bidragsgivare', '$nekadAv', '{$titel}', '{$innehall}', '{$anledning}', '$datum')";
 ```
 Variabler som används: **sidId**, **nekadAv** och **anledning**. (Vilken uppdaterings som skall nekas) denna funktion lägger till en uppdatering i nekadeuppdateringar tabellen. Den tar inte bort dem helt.
 
 _doljwiki:_
 ```php
-1.	$wikiId = $_POST['wikiId']; 
-2.	if($dolt==0){$conn->query("UPDATE wiki SET dolt=1 WHERE tjanstId = '{$wikiId}'");}
-3.	else if($dolt==1){$conn->query("UPDATE wiki SET dolt=0 WHERE tjanstId = '{$wikiId}'");}
+9.	$wikiId = $_POST['wikiId']; 
+10.	if($dolt==0){$conn->query("UPDATE wiki SET dolt=1 WHERE tjanstId = '{$wikiId}'");}
+11.	else if($dolt==1){$conn->query("UPDATE wiki SET dolt=0 WHERE tjanstId = '{$wikiId}'");}
 ```
 Variabler som används: **wikiId**. (Vilken wiki som skall döljas) denna funktion döljer wikin, den tar inte bort något.
 
 
 _doljWikiSida:_
 ```php
-1.	$id = $_POST['id']; 
-2.	if($dolj==0){$conn->query("UPDATE wikisidor SET dolt=1 WHERE id = '{$id}'");}
-3.	else if($dolj==1){$conn->query("UPDATE wikisidor SET dolt=0 WHERE id = '{$id}'");}
+12.	$id = $_POST['id']; 
+13.	if($dolj==0){$conn->query("UPDATE wikisidor SET dolt=1 WHERE id = '{$id}'");}
+14.	else if($dolj==1){$conn->query("UPDATE wikisidor SET dolt=0 WHERE id = '{$id}'");}
 ```
 Variabler som används: **id**. (Vilken wiki sida som skall döljas) denna funktion döljer wiki sidan, den tar inte bort något.
 
 _lasaSida:_
 ```php
-1.	$id = $_POST['id']; 
-2.	if($lasa==0){$conn->query("UPDATE wikisidor SET wikisidor.last=1 WHERE id = '{$id}'");}
-3.	else if($lasa==1){$conn->query("UPDATE wikisidor SET wikisidor.last=0 WHERE id = '{$id}'");}
+15.	$id = $_POST['id']; 
+16.	if($lasa==0){$conn->query("UPDATE wikisidor SET wikisidor.last=1 WHERE id = '{$id}'");}
+17.	else if($lasa==1){$conn->query("UPDATE wikisidor SET wikisidor.last=0 WHERE id = '{$id}'");}
 ```
 Variabler som används: **id**. (Vilken wiki sida som skall låsas) denna funktion låser wiki sidan, den tar inte bort något.
 
 _privatiseraWiki_:
 ```php
-1.	$WikiId = $_POST['WikiId']; 
-2.	$privat = $_POST['privat'];  
-3.      $result = $conn->query("SELECT * FROM Wiki where id= $WikiId ");
-4.	$uppdateraTjanst = "UPDATE tjanst SET privat = '{$privat}' WHERE id = $tjanstId ";
+18.	$WikiId = $_POST['WikiId']; 
+19.	$privat = $_POST['privat'];  
+20.      $result = $conn->query("SELECT * FROM Wiki where id= $WikiId ");
+21.	$uppdateraTjanst = "UPDATE tjanst SET privat = '{$privat}' WHERE id = $tjanstId ";
 ```
 Variabler som används: **WikiId** och **privat**. privat är antingen 1 eller 0 (true eller false). Denna funktion kan alltså både privatisera eller avprivatisera en wiki beroende på vilka värden man skickar med.
