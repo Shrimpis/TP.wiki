@@ -39,7 +39,7 @@ Först måste funktionen väljas mellan _skapa.php_, _redigera.php_ och _tabort.
 Exempel på ett anrop:
 localhost/tp/funktioner/**tabort.php**?**funktion**=**tabortWiki**&wikiId=5
 
-### skapa
+### Skapa
 Funktionen "skapa" är uppdelad i flera separata funktioner:
 
 _skapaWiki:_
@@ -110,7 +110,7 @@ _tabortWikiSida:_
 ```
 Variabler som används: **sidId**. (Vilken sida på wikin som skall tas bort) denna funktion tar bort en sida från en wiki och lägger in den i sidhistoriken.
 
-### redigera
+### Redigera
 Funktionen "redigera" är uppdelad i flera separata funktioner:
 
 _godkannUppdatering:_
