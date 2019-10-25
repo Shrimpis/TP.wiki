@@ -22,7 +22,7 @@ HTTP definierar fyrtio standardkoder som kan användas för att förmedla result
 |1xx: Informativ|Kommunicerar information om överföringsprotokollnivå.|
 |2xx: Framgång|Indikerar att användarens begäran accepterades framgångsrikt.|
 |3xx: Omdirigering|Indikerar att användaren måste vidta några ytterligare åtgärder för att slutföra sin begäran.|
-|4xx: Klientfel|Denna kategori av felstatuskoder riktar fingret mot klienter.|
+|4xx: Klientfel|Denna kategori av felstatuskoder pekar mot klienterna.|
 |5xx: Serverfel|Servern tar ansvar för dessa felstatuskoder.|
 
 
