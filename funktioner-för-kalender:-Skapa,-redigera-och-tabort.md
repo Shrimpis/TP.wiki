@@ -48,4 +48,4 @@ _skapaKalenderevent:_
 6.      $slut = $_POST['slutTid'];
 3.	mysqli_query($conn,"INSERT INTO event(skapadAv,titel,innehall,startTid,slutTid) VALUES($anvandarId,'{$titel}','{$innehall}','{$start}','{$slut}')");
 ```
-Variabler som används: **anvandarId**, **kalenderId**, **titel**, **innehall**, **start** och **slut**. (Vilken användare som gör kalendern, kalendern som sidan är kopplad till.)
+Variabler som används: **anvandarId**, **kalenderId**, **titel**, **innehall**, **startTid** och **slutTid**. (Vilken användare som gör eventet, kalendersida som eventet är kopplad till, titeln på eventet, en beskrivande text för eventet, tiden som eventet börjar och tiden som eventet slutar.)
