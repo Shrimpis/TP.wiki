@@ -108,7 +108,7 @@ _tabortWikiSida:_
 1.	$sidId = $_POST["sidId"];
 2.      $result = ($conn->query("SELECT * FROM wikisidor WHERE id = '{$sidId}'"));
 ```
-Variabler som används: **sidId**. (Vilken sida på wikin som skall tas bort) denna funktion tar bort en sida från en wiki och lägger in den i sidhistoriken.
+Variabler som används: **sidId**. (Vilken sida på wikin som skall tas bort) denna funktion tar bort en sida från ett wiki.
 
 ### Redigera
 Funktionen "redigera" är uppdelad i flera separata funktioner:
