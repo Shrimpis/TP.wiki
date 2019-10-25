@@ -1,12 +1,12 @@
 **Senast uppdaterad:** 2019-10-18
 
 Läs detta licensavtal noggrant innan du klickar på samtycker eller använder The Provider webbtjänster.
-Genom att samtycka eller använder applikationen, godkänner du till att vara bunden enligt villkoren i detta avtal.
-Om du inte samtycker till villkoren i detta avtal använd inte applikationen.
+Genom att samtycka eller använder tjänsten, godkänner du till att vara bunden enligt villkoren i detta avtal.
+Om du inte samtycker till villkoren i detta avtal använd inte tjänsten.
   
 ### Restriktioner
 Du accepterar att du:
-1. inte säljer, hyr ut, ger bort, distribuerar, skickar, lägger ut eller avslöjar licenser, eller på annat sätt kommersiellt utnyttja applikationen eller göra applikationen tillgänglig för tredje part.
+1. inte säljer, hyr ut, ger bort, distribuerar, skickar, lägger ut eller avslöjar licenser, eller på annat sätt kommersiellt utnyttja tjänsten eller göra tjänsten tillgänglig för tredje part.
 
 2. inte utesluter funktionen att flagga/rapportera information som publiceras.
 
@@ -19,13 +19,13 @@ Den information som du publicerar på tjänsten ägs utav The Provider. Om du pu
 Dina personuppgifter kommer endast lagras för att The Provider ska kunna kontakta och spåra dig om du skulle publicera känslig information. The Provider kommer inte att använda eller sprida dina personuppgifter publikt.
 
 ### Ändringar av ansökan
-The Provider förbehåller sig rätten att modifiera, uppskjuta eller avbryta, tillfälligt eller permanent, applikationen eller någon tjänst som den ansluter till, med eller utan föregående meddelande och utan skyldighet gentemot dig.
+The Provider förbehåller sig rätten att modifiera, uppskjuta eller avbryta, tillfälligt eller permanent, tjänsten, med eller utan föregående meddelande och utan skyldighet gentemot dig.
  
 ### Uppsägning av avtalet
 Detta avtal ska gälla tills det sägs upp av dig eller The Provider.
 The Provider kan, efter eget gottfinnande, när som helst och med eller utan anledning, avbryta eller säga upp detta avtal med eller utan föregående meddelande.
 Detta avtal kommer att upphöra omedelbart, utan föregående meddelande från The Provider, om du inte följer bestämmelserna i detta avtal. Du kan också säga upp detta avtal genom att kontakta The Provider och be dem avsluta dina tjänster.
-Vid uppsägning av detta avtal ska du upphöra all användning av applikationen och ta bort alla kopior av applikationen från ditt system.
+Vid uppsägning av detta avtal ska du upphöra all användning av tjänsten och ta bort alla kopior av tjänsten från ditt system.
  
 ### Uppdelning
 Om någon bestämmelse i detta avtal anses vara inte verkställbar eller ogiltig kommer sådan bestämmelse att vara ändrad och tolkad för att uppnå målen för en sådan bestämmelse i största utsträckning enligt relevant lag och de återstående bestämmelserna kommer att fortsätta med full kraft och verkan.
