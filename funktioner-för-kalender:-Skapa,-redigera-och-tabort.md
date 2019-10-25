@@ -49,3 +49,13 @@ _skapaKalenderevent:_
 3.	mysqli_query($conn,"INSERT INTO event(skapadAv,titel,innehall,startTid,slutTid) VALUES($anvandarId,'{$titel}','{$innehall}','{$start}','{$slut}')");
 ```
 Variabler som används: **anvandarId**, **kalenderId**, **titel**, **innehall**, **startTid** och **slutTid**. (Vilken användare som gör eventet, kalendersida som eventet är kopplad till, titeln på eventet, en beskrivande text för eventet, tiden som eventet börjar och tiden som eventet slutar.)
+
+### Tabort
+Funktionen tabort är uppdelad i flera separata funktioner:
+
+_tabortKalender:_
+```php
+1.	$tjanstId = $_POST['tjanstId']; 
+2.	$sql = "DELETE FROM kalender WHERE tjanstId = '{$tjanstId}'";
+```
+Variabler som används: **tjanstId**. (tjanstId på kalendern som skall tas bort).
