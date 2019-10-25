@@ -37,3 +37,15 @@ _skapaKalendersida:_
 3.	$skapasida = "INSERT INTO kalendersida(anvandarId,kalenderId) VALUES($anvandarId,$kalenderId)"; 
 ```
 Variabler som används: **anvandarId** och **kalenderId**. (Vilken användare som gör kalendern, kalendern som sidan är kopplad till.)
+
+_skapaKalenderevent:_
+```php
+1.	$anvandarId = $_POST['anvandarId'];  
+2.	$kalenderId = $_POST['kalenderId'];
+3.      $titel = $_POST['titel'];
+4.      $innehall = $_POST['innehall'];
+5.      $start = $_POST['startTid'];
+6.      $slut = $_POST['slutTid'];
+3.	mysqli_query($conn,"INSERT INTO event(skapadAv,titel,innehall,startTid,slutTid) VALUES($anvandarId,'{$titel}','{$innehall}','{$start}','{$slut}')");
+```
+Variabler som används: **anvandarId**, **kalenderId**, **titel**, **innehall**, **start** och **slut**. (Vilken användare som gör kalendern, kalendern som sidan är kopplad till.)
