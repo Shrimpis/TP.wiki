@@ -1,6 +1,6 @@
-# json
+# Json
 
-### url användning
+### Url användning
 
 Wiki/json/wikijson.php?**anvandare**="_id för användaren_"&**wiki**="_id på den wiki som ska visas_"
 
