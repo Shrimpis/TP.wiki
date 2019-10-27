@@ -2,8 +2,12 @@
 
 ### url användning
 
-Wiki/json/wikijson.php?anvandare="id för användaren"
-detta ger **wiki** den innehåller **anvandarnamn**, **privat**, **titel** och en array som heter **sidor**. den innehåller **bidragsgivare**, **datum**, **godkantAv**, **godKantAvNamn**, **id**, **innehall** och **titel**.
+Wiki/json/wikijson.php?**anvandare**="id för användaren"&**wiki**="id på den wiki som ska visas"
+detta kommer hämta den wiki med hjälp av wiki id. detta går bara om du är ägare till wikin
+Den innehåller **anvandarnamn**, **privat**, **titel** och en array som heter **sidor**. den innehåller **bidragsgivare**, **datum**, **godkantAv**, **godKantAvNamn**, **id**, **innehall** och **titel**.
+
+
+
 
 Wiki/json/sidversion.php?sidId="id för sidan"
 detta är för att visa alla **sidversioner** för en wiki sida.
