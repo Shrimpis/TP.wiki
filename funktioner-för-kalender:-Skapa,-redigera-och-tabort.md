@@ -57,15 +57,14 @@ _aktiverEvent:_
 ```php
 1.	$id = $_POST['id']; 
 2.	if($aktiv==0){
-                        $sql= "UPDATE event SET aktiv = '1' WHERE id = $id ";
-                        $conn->query($sql);
-                        break;
+             $sql= "UPDATE event SET aktiv = '1' WHERE id = $id ";
+             $conn->query($sql);
+             break;
         }
 3.      else if($aktiv==1){
-                        $sql= "UPDATE event SET aktiv = '0' WHERE id = $id ";
-                        $conn->query($sql);
-                        
-                       break;
+             $sql= "UPDATE event SET aktiv = '0' WHERE id = $id ";
+             $conn->query($sql);
+             break;
         }
 ```
 Variabler som används: **id**. (id på event som skall aktiveras/inaktiveras).
