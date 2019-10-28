@@ -70,6 +70,20 @@ _aktiverEvent:_
 Variabler som används: **id**. (id på event som skall aktiveras/inaktiveras).
 
 
+_redigeraEvent:_
+```php
+1.	$id = $_POST['id']; 
+2.	$titel = $_POST['titel'];
+3.      $innehall = $_POST['innehall'];
+4.      $startTid = $_POST['startTid'];
+5.      $slutTid = $_POST['slutTid'];
+6.           $sql= "UPDATE event SET aktiv = '1' WHERE id = $id ";
+             $conn->query($sql);
+   
+```
+Variabler som används: **id**, **titel**, **innehall**, **startTid**, **slutTid**. (id på event som skall redigeras).
+
+
 ### Tabort
 Funktionen tabort är uppdelad i flera separata funktioner:
 
