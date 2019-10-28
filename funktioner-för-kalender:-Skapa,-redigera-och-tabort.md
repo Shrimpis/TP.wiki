@@ -66,3 +66,10 @@ _tabortKalendersida:_
 2.	$sql = "DELETE FROM kalendersida WHERE id = '{$sidId}'";
 ```
 Variabler som används: **sidId**. (id på kalendersidan som skall tas bort).
+
+_tabortEventa:_
+```php
+1.	$id = $_POST['id']; 
+2.	$sql = "DELETE FROM event WHERE id = '{$id}'";
+```
+Variabler som används: **id**. (id på event som skall tas bort).
