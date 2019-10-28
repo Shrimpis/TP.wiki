@@ -52,6 +52,7 @@ Variabler som används: **anvandarId**, **kalenderId**, **titel**, **innehall**,
 
 ### Redigera
 Funktionen skapa är uppdelad i flera separata funktioner:
+
 _aktiverEvent:_
 ```php
 1.	$id = $_POST['id']; 
