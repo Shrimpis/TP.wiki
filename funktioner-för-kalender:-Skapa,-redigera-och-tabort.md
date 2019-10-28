@@ -67,7 +67,7 @@ _tabortKalendersida:_
 ```
 Variabler som används: **sidId**. (id på kalendersidan som skall tas bort).
 
-_tabortEventa:_
+_tabortEvent:_
 ```php
 1.	$id = $_POST['id']; 
 2.	$sql = "DELETE FROM event WHERE id = '{$id}'";
