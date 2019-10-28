@@ -50,6 +50,26 @@ _skapaKalenderevent:_
 ```
 Variabler som används: **anvandarId**, **kalenderId**, **titel**, **innehall**, **startTid** och **slutTid**. (Vilken användare som gör eventet, kalendersida som eventet är kopplad till, titeln på eventet, en beskrivande text för eventet, tiden som eventet börjar och tiden som eventet slutar.)
 
+### Redigera
+Funktionen skapa är uppdelad i flera separata funktioner:
+_aktiverEvent:_
+```php
+1.	$id = $_POST['id']; 
+2.	if($aktiv==0){
+                        $sql= "UPDATE event SET aktiv = '1' WHERE id = $id ";
+                        $conn->query($sql);
+                        break;
+        }
+3.      else if($aktiv==1){
+                        $sql= "UPDATE event SET aktiv = '0' WHERE id = $id ";
+                        $conn->query($sql);
+                        
+                       break;
+        }
+```
+Variabler som används: **id**. (id på event som skall aktiveras/inaktiveras).
+
+
 ### Tabort
 Funktionen tabort är uppdelad i flera separata funktioner:
 
