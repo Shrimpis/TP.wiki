@@ -76,10 +76,10 @@ _tabortKonto:_
 ```
 Variabler som används: **UID**. (användarens id). Denna funktion tar inte bort en användare utan sätten den som inaktiv så att den inte kan använda några tjänster men fortfarande existerar i databasen. Detsamma med allt som den gjort.
 
-_redigeraRoll:_
+_harddelkonto:_
 ```php
 1.  $UID = mysqli_real_escape_string($conn, $_POST['anvandarid']);
 2.  $delkonto = "DELETE FROM anvandare WHERE id ='{$UID}'";
 
 ```
-Variabler som används: **anvandarId**. anvandarId är användarens unika id. Denna funktion tar bort alla spår av en användare från databasen, den tar även bort allt den gjort på olika tjänster. Denna funktion är meningen att man ska göra på en okontrollerbar superadmin som bryter mot EULAn. Däremot är det upp till the_provider att bestämma vem som får tillgång till den (att ge en superadmin tillgång till denna funktion rekommenderas INTE!).
+Variabler som används: **anvandarId**. anvandarId är användarens unika id. Denna funktion tar bort alla spår av en användare från databasen, den tar även bort allt den gjort på olika tjänster. Denna funktion är meningen att man ska göra på en okontrollerbar superadmin som bryter mot EULAn. Däremot är det upp till the_provider att bestämma vem som får tillgång till den (att ge en superadmin eller vanlig användare tillgång till denna funktion rekommenderas INTE då den är gjort specifikt för the provider!).
