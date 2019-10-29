@@ -21,7 +21,7 @@ Här kan du hitta allt möjligt skôj!
 * [Wiki: Visa Wiki](https://github.com/Shrimpis/TP/wiki/Funktioner-f%C3%B6r-visa-Wiki)
 
 ##### Kalender
-* [Kalender: Skapa, Redigera och ta bort]()
+* [Kalender: Skapa, Redigera och ta bort](https://github.com/Shrimpis/TP/wiki/funktioner-f%C3%B6r-kalender:-Skapa,-redigera-och-tabort)
 * [Kalender: Json]()
 * [Kalender: Visa Wiki]()
 
