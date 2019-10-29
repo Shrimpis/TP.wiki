@@ -8,4 +8,6 @@ json som hämtas ger **anvandarnamn**, **titel**, **privat** och en array som he
 
 ***
 
-xhttp.send("anvandare='id för användaren'&kalenderSida='kalenderSidans id'");
+anvandare='id för användaren'&kalenderSida='kalenderSidans id'
+
+json ger **anvandarId** och en array som heter **event** den innehåller alla event. varje event har **aktiv**, **id**, *innehall**, **skapadAv**, **startTid**, **slutTid**, **titel**
