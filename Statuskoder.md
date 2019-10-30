@@ -5,7 +5,11 @@
   - [201 (Created)](#201-created)
   - [202 (Accepted)](#202-accepted)
   - [204 (No Content)](#204-no-content)
+  - [301 (Move Permanently)](#301-move-permanently)
   - [400 (Bad Request)](#400-bad-request)
+  - [401 (Unauthorized)](#401-unauthorized)
+  - [404 (Not Found)](#404-not-found)
+  - [415 (Unsupported Media Type)](#415-unsupported-media-type)
 
 
 ***
@@ -40,7 +44,20 @@ Denna indikerar att funktionen har framgångsrikt genomfört den åtgärd som kl
 #### 204 (No Content)
 Denna indikerar att funktionen har framgångsrikt genomfört den åtgärd som klienten begärde och genomfört någon typ av tabortfunktion.
 
+#### 301 (Move Permanently)
+Den här svarskoden innebär att URI för den begärda resursen har ändrats. Förmodligen skulle den nya URI ges i svaret.
+
 #### 400 (Bad Request)
 400 är den generiska felstatusen på klientsidan, används när ingen annan 4xx-felkod är lämplig. Fel kan vara som felformad begärsyntax, ogiltiga parametrar för förfrågningsmeddelanden eller för en vilseledande förfrågan.
+
+#### 401 (Unauthorized)
+Även om HTTP-standarden anger "Unauthorized" betyder detta svar också "unauthenticated". Det vill säga att klienten måste verifiera sig själv för att få det begärda svaret.
+
+#### 404 (Not Found)
+Servern kan inte hitta den begärda resursen. I webbläsaren betyder det att webbadressen inte känns igen. I ett API kan detta också betyda att slutpunkten är giltig men resursen i sig inte existerar. Servrar kan också skicka detta svar istället för 403 för att dölja förekomsten av en resurs från en obehörig klient. Den här svarskoden är förmodligen den mest kända på grund av dess ofta förekommande webben.
+
+#### 415 (Unsupported Media Type)
+Medieformatet för den begärda informationen stöds inte av servern, så servern avvisar begäran.
+
 
 
