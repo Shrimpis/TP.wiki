@@ -11,10 +11,6 @@ Varje funktion namnges enlig följande standard i sin respektive PHP-fil (skapa.
 5.	function taborWikisida(){  
 6.	  
 7.	}  
-8.	  
-9.	function tabortTjanst(){  
-10.	  
-11.	}  
 
 ```
 
