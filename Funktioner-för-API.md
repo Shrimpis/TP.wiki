@@ -41,10 +41,13 @@ Ett felmeddelande fungerar på samma sätt, den enda skillnaden är att koden in
 
 ```php
 1.  if(mysqli_query($conn, $sql)){
-2. hantering('202','Felmeddelande');
+2. hantering('202','Meddelande');
+3. }else{
+4. hantering('400','Felmeddelande');
 
 ```
 
+Hantering är en separat funktion som hämtas genom en include från en annan fil.
 Svaret på denna funktion kommer att se ut så här:
 
 **{"code":"202","status":"Accepted","msg":"Comment deleted"}**
