@@ -2,7 +2,7 @@
 ### URL användning:
 **antal** är inte klar.
 
-**anvandare**=”nummer” & **blogg**=”nummer” & **inlagg**=”nummer” **antal**=”nummer”.
+**anvandare**=”nummer” & **blogg**=”nummer” & **inlagg**=”nummer”.
  om inget är valt så visas alla användare. denna json innehåller **anamn**, **email **och **id**
 
 
@@ -16,4 +16,4 @@ innehåller information på användaren och bloggen som är vald. den har även 
 
 Om **anvandare**, **blogg** och **inlagg** är set så visas allt i det inlägget.
 det finns **datum** en array som heter **gillningar** ett **id**, **innehall** en array som heter **kommentarer**
-komentarer innehåller en array av kommentarer. deta är rekursivt vilket betyder att det kan finnas kommentarer i kommentarer för evigt. i varje kommentar så finns det 
+komentarer innehåller en array av kommentarer. deta är rekursivt vilket betyder att det kan finnas kommentarer i kommentarer oändligt. i varje kommentar så finns det 
