@@ -24,7 +24,7 @@ anvandare='id för användaren'&kalenderSida='kalenderSidans id'
 json ger **anamn** och en array som heter **event** den innehåller alla event. varje event har **aktiv**, **id**, **innehall**, **skapadAv**, **startTid**, **slutTid**, **titel**
 
 ***
-´´´ javascript
+``` js
 function init(){
                 var xhttp = new XMLHttpRequest();
 
@@ -40,4 +40,4 @@ function init(){
                 xhttp.send("anvandare=1&kalender=1");
 
             }
-´´´
+```
