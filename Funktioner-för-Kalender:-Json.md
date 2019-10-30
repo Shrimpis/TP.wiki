@@ -22,3 +22,22 @@ json som hämtas ger **anvandarnamn**, **titel**, **privat** och en array som he
 anvandare='id för användaren'&kalenderSida='kalenderSidans id'
 
 json ger **anamn** och en array som heter **event** den innehåller alla event. varje event har **aktiv**, **id**, **innehall**, **skapadAv**, **startTid**, **slutTid**, **titel**
+
+***
+´´´
+function init(){
+                var xhttp = new XMLHttpRequest();
+
+                xhttp.onreadystatechange = function() {
+                if (this.readyState == 4 && this.status == 200) {
+                    var json=JSON.parse(this.responseText);
+                    console.log(json);
+                    console.log(json.titel);
+                }
+                };
+                xhttp.open("POST", "kalenderjson.php", true);
+                xhttp.setRequestHeader("Content-type", "application/x-www-form-urlencoded");
+                xhttp.send("anvandare=1&kalender=1");
+
+            }
+´´´
