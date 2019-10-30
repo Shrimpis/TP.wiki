@@ -48,7 +48,7 @@ Ett felmeddelande fungerar på samma sätt, den enda skillnaden är att koden in
 
 ```
 
-Hantering är en separat funktion som hämtas genom en include från en annan fil.
+Hantering är en separat funktion som hämtas genom en _include_ från en annan fil.
 Svaret på denna funktion kommer att se ut så här:
 
 **{"code":"202","status":"Accepted","msg":"Kommentaren togs bort."}**
