@@ -7,9 +7,13 @@ anvandare='_id för användaren_'&kalender='_kalender id_'
 json som hämtas ger **anvandarnamn**, **titel**, **privat** och en array som heter **sidor** sidor innehåller **id** och **anamn**
 
 **json** är ett exempel namn på den variabel som skapas med json.
+
 **json.anamn** används för att veta namnet på ägaren för kalendern.
+
 **json.privat** är alltid 0 för en kalender är alltid privat.
+
 **json.sidor[0].id** är det nummer som används för att hitta allt som finns i en sida. kan användas i den json nedanför.
+
 
 **json.**
 
