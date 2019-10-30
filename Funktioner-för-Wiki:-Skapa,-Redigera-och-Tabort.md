@@ -98,10 +98,8 @@ _tabortWiki:_
 ```php
 1.	$wikiId = $_POST['wikiId']; 
 2.	$delTjanst = "DELETE FROM tjanst WHERE id='{$wikiId}'";
-3.	$delwiki = "DELETE FROM wiki WHERE tjanstId='{$wikiId}'";
-4.      $delsida = "DELETE FROM wikisidor WHERE wikiId='{$wikiId}'"; 
 ```
-Variabler som används: **wikiId**. (Vilken wiki som skall tas bort) denna funktion tar bort wikin helt från systemet istället för att inaktivera den.
+Variabler som används: **wikiId**. (Vilken wiki som skall tas bort) denna funktion tar bort wikin helt från systemet istället för att inaktivera den. Funktionen tar även bort alla objekt kopplade till wikin.
 
 _tabortWikiSida:_
 ```php
