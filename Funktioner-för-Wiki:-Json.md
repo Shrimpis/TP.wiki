@@ -2,7 +2,7 @@
 
 ### Url användning
 
-Wiki/json/wikijson.php?**anvandare**="_id för användaren_"&**wiki**="_id på den wiki som ska visas_"
+**anvandare**="_id för användaren_"&**wiki**="_id på den wiki som ska visas_"
 
 Detta kommer hämta Wikin med hjälp av wiki id. detta går bara om du är ägare till wikin. om du inte är äggare så får du error vid hämtning av data.
 
