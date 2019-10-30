@@ -1,7 +1,5 @@
-**Funktioner för:**
-
 ##### API
-* [API: Hur man använder vår API](https://github.com/Shrimpis/TP/wiki/Funktioner-f%C3%B6r-API)
+* [Hur man använder vår API](https://github.com/Shrimpis/TP/wiki/Funktioner-f%C3%B6r-API)
 
 ##### Blogg
 * [Blogg: Skapa, Redigera och ta bort](https://github.com/Shrimpis/TP/wiki/Funktioner-f%C3%B6r-Blogg:-Skapa,-Redigera-och-ta-bort)
@@ -19,7 +17,6 @@
 * [Kalender: Visa Kalender](https://github.com/Shrimpis/TP/wiki/Funktioner-f%C3%B6r-visa-Kalender)
 
 **Övrigt:**
-
 * [Statuskoder](https://github.com/Shrimpis/TP/wiki/Statuskoder)
 * [Variabellista](https://github.com/Shrimpis/TP/wiki/Variabellista)
 * [Licensavtal](https://github.com/Shrimpis/TP/wiki/Licensavtal)
