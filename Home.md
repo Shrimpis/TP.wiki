@@ -22,7 +22,7 @@ Här kan du hitta allt möjligt skôj!
 
 ##### Kalender
 * [Kalender: Skapa, Redigera och ta bort](https://github.com/Shrimpis/TP/wiki/funktioner-f%C3%B6r-kalender:-Skapa,-redigera-och-tabort)
-* [Kalender: Json]()
+* [Kalender: Json](https://github.com/Shrimpis/TP/wiki/Funktioner-f%C3%B6r-Kalender:-Json)
 * [Kalender: Visa Kalender](https://github.com/Shrimpis/TP/wiki/Funktioner-f%C3%B6r-visa-Kalender)
 
 **Övrigt:**
