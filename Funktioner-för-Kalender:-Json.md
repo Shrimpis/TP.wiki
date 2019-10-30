@@ -38,6 +38,5 @@ function init(){
                 xhttp.open("POST", "kalenderjson.php", true);
                 xhttp.setRequestHeader("Content-type", "application/x-www-form-urlencoded");
                 xhttp.send("anvandare=1&kalender=1");
-
-            }
+}
 ```
