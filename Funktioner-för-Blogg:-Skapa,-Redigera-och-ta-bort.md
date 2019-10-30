@@ -229,23 +229,18 @@ Funktionen för att ta bort är uppdelad i fyra separata funktioner:
 _tabortBlogg_:
 ```php
 1.	$bloggId = $_POST['bloggId'];
-2.	    $delTjanst = "DELETE FROM tjanst WHERE id='{$bloggId}'";  
-3.	    $delBlogg = "DELETE FROM blogg WHERE tjanstId='{$bloggId}'";
-4.	    $delInlagg = "DELETE FROM blogginlagg WHERE bloggId='{$bloggId}'";
-5.	    $IIDarray = ($conn->query("SELECT id FROM blogginlagg WHERE bloggId ='{$bloggId}'"));
-6.	    $delKommentar="DELETE FROM kommentar WHERE inlaggId=$inlaggsId";
+2.	$tjanstId = ($conn->query("SELECT tjanstId FROM blogg WHERE id = $bloggId"));
+3.      $taBortBlogg = "DELETE FROM tjanst WHERE id='{$tjanstId}'";
 ```
-Variabler som används: **bloggId**. Denna funktion tarbort bloggen, alla dess blogginlägg, alla kommentarer på de blogginläggen och gillningar.
+Variabler som används: **bloggId**. Denna funktion tar bort bloggen, alla dess blogginlägg, alla kommentarer på de blogginläggen och gillningar.
 
 
 _tabortInlagg_:
 ```php
 1.	$inlaggsId = mysqli_real_escape_string($conn, $_POST['inlaggsId']);  
-2.	$delInlagg = "DELETE FROM blogginlagg WHERE id='{$inlaggsId}'";  
-3.	$delKommentar = "DELETE FROM kommentar WHERE inlaggId=$inlaggsId"; 
-4.      $delLike="DELETE FROM gillningar WHERE inlaggId=$inlaggsId";
+2.	$taBortInlagg = "DELETE FROM blogginlagg WHERE id='{$inlaggsId}'";
 ```
-Variabler som används: **inlaggsId**.
+Variabler som används: **inlaggsId**. Tar bort inlägget och alla andra objekt som är kopplade till inlägget.
 
 
 _tabortKommentar_:
