@@ -2,6 +2,7 @@
 * [Introduktion](#Introduktion)
 * [Hur man använder API](#hur-man-använder-api)
   * [Ett exempel på ett anrop](#ett-exempel-på-ett-anrop)
+* [Felhantering](#felhantering)
 
 ***
 
