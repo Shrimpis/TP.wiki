@@ -12,10 +12,10 @@ json som hämtas ger **anvandarnamn**, **titel**, **privat** och en array som he
 
 **json.privat** är alltid 0 för en kalender är alltid privat.
 
-**json.sidor[0].id** är det nummer som används för att hitta allt som finns i en sida. kan användas i den json nedanför.
+**json.sidor[0].id** är det nummer som används för att hitta allt som finns i en kalendersida. kan användas i den json nedanför den är **kalenderSida**.
 
 
-**json.**
+**json.sidor[0].anamn** namnet på skaparen av kalendersidan
 
 ***
 
