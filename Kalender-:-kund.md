@@ -3,7 +3,7 @@
 
 #### skapaKalender ####
 _POST_: /api.php
-| Variabler | Typ | Beskrivning |
-| --------- | ------- | -------- |
+|Variabler |Typ |Beskrivning |
+|---------|------|-------- |
 | anvandarId | int | användaren som äger Kalendern |
 | titel | String | titel på Kalendern |
