@@ -17,6 +17,7 @@
 
 ### Introduktion
 Alla dessa funktioner är uppbyggda med hjälp av _function_ i PHP. 
+För att anropa en funktion behöver man en api-nyckel
 Varje funktion namnges enlig följande standard i sin respektive PHP-fil (skapa.php, redigera.php och tabort.php):
 
 ```php
