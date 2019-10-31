@@ -73,4 +73,6 @@ _POST_: /api.php
 |KalenderIDS|array|kalendersidorna som du vill skicka inbjudan till|
 
 
-## Skapa ##
+## tabort ##
+
+## redigera ##
