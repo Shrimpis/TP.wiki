@@ -54,3 +54,20 @@ _POST_: /api.php
 |titel|String|eventets namn|
 |startTid|String|eventets startdatum, sekundexakt|
 |slutTid|String|eventets slutdatum, sekundexakt|
+
+
+#### bjudin ####
+_POST_: /api.php 
+
+|Variabler|Typ|Beskrivning|
+|---------|------|--------|
+|tjanst=Kalender|String|tjänsten som du vill ha tag på är kalender|
+|typ=funktion|String|Specifierar att du vill ha en funktion|
+|handling=skapa|String|vilken funktionstyp du vill ha|
+|funktion=bjudin|String|vilken funktion du vill ha|
+ 
+
+|Variabler|Typ|Beskrivning|
+|---------|------|--------|
+|eventID|int|eventet som du vill bjuda in någon till|
+|KalenderIDS|array|kalendersidorna som du vill skicka inbjudan till|
