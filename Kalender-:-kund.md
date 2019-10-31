@@ -71,3 +71,6 @@ _POST_: /api.php
 |---------|------|--------|
 |eventID|int|eventet som du vill bjuda in någon till|
 |KalenderIDS|array|kalendersidorna som du vill skicka inbjudan till|
+
+
+## Skapa ##
