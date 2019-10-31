@@ -6,18 +6,28 @@ _POST_: /api.php
 
 |Variabler|Typ|Beskrivning|
 |---------|------|--------|
+|tjanst=Kalender|String|tjänsten som du vill ha tag på är kalender|
+|typ=funktion|String|Specifierar att du vill ha en funktion|
+|handling=skapa|String|vilken funktionstyp du vill ha|
+|funktion=skapaKalender|String|vilken funktion du vill ha|
+
+|Variabler|Typ|Beskrivning|
+|---------|------|--------|
 |anvandarId|int|användaren som äger Kalendern|
 |titel|String|titel på Kalendern|
  
+
+ 
+#### skapaKalendersida ####
+_POST_: /api.php 
+
 |Variabler|Typ|Beskrivning|
 |---------|------|--------|
 |tjanst=Kalender|String|tjänsten som du vill ha tag på är kalender|
 |typ=funktion|String|Specifierar att du vill ha en funktion|
 |handling=skapa|String|vilken funktionstyp du vill ha|
-|funktion=skapaKalender|String|vilken funktion du vill ha|
+|funktion=skapaKalendersida|String|vilken funktion du vill ha|
  
-#### skapaKalendersida ####
-_POST_: /api.php 
 
 |Variabler|Typ|Beskrivning|
 |---------|------|--------|
@@ -25,9 +35,3 @@ _POST_: /api.php
 |KalenderId|int|Kalendern som sidan finns på|
 
  
-|Variabler|Typ|Beskrivning|
-|---------|------|--------|
-|tjanst=Kalender|String|tjänsten som du vill ha tag på är kalender|
-|typ=funktion|String|Specifierar att du vill ha en funktion|
-|handling=skapa|String|vilken funktionstyp du vill ha|
-|funktion=skapaKalendersida|String|vilken funktion du vill ha|
