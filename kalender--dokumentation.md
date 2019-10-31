@@ -1,1 +1,0 @@
-# hur man använder Kalendertjänster #
