@@ -3,4 +3,7 @@
 
 #### skapaKalender ####
 _POST_: /api.php
-Inmatningsdata som behövs: **anvandarId** och **titel**
+| Variabler | Typ | Beskrivning |
+| --------- | ------- | -------- |
+| anvandarId | int | användaren som äger Kalendern |
+| titel | String | titel på Kalendern |
