@@ -2,5 +2,5 @@
 ## Skapa ##
 
 #### skapaKalender ####
-_POST
+_POST_: /api.php
 Inmatningsdata som behövs: **anvandarId** och **titel**
