@@ -16,22 +16,7 @@ Du accepterar att du:
 Den information som du publicerar på tjänsten ägs utav The Provider. Om du publicerar information som inte The Provider samtycker med har de rätten att använda ditt konto på tjänsten för att ta bort/redigera denna information om du inte gör det vid begäran.
  
 ### Personuppgiftsbehandling
-Dina personuppgswitch($_POST['funktion']){
-
-    case 'skapaWiki':
-        skapaWiki($conn);
-        break;
-    case 'skapaWikiUppdatering':
-        skapaWikiUppdatering($conn);
-        break;
-    case 'sokFalt':
-        sokFalt($conn);
-        break;
-    default:
-        hantering('400','ERROR: Något fel med URL-parametrarna för din begäran. Kontrollera dokumentationen.');
-        break;
-
-}ifter kommer endast lagras för att The Provider ska kunna kontakta och spåra dig om du skulle publicera känslig information. The Provider kommer inte att använda eller sprida dina personuppgifter publikt.
+Dina personuppgifter kommer endast lagras för att The Provider ska kunna kontakta och spåra dig om du skulle publicera känslig information. The Provider kommer inte att använda eller sprida dina personuppgifter publikt.
 
 ### API-hantering
 Som kund kommer du att bli tilldelad en API-nyckel, Application Programming Interface, som ger dig tillgång till The Providers webbtjänster. Denna nyckeln måste du hålla dolt för publiken och om du skulle sprida den eller låta någon annan använda din API-nyckel har The Provider rätt att ta bort den.
