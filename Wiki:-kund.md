@@ -97,7 +97,7 @@ Variabler:
 |wikiId|int|id på den wikin som ska bli privat|
 |privat|int|Om satt till 0 är wikin öppen, om satt till 1 är wikin privat|
 
-##Ta bort
+## Ta bort
 
 #### tabortWiki
 Tar bort en wiki och alla relaterade objekt på den.
