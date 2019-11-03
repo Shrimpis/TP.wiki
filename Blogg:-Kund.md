@@ -1,6 +1,6 @@
 ### Introduktion
 
-I vår webbtjänst för blogg finns flera funktioner som delas in i tre kategorier: Skapa, redigera och Ta bort.
+I vår webbtjänst för blogg finns flera funktioner som delas in i tre kategorier: Skapa, redigera och Ta bort. Dessa funktioner är hur du interagerar med våran tjänst för blogg och nedan ser du vad de behöver för att fungera.
 
 ### Skapa
 
