@@ -24,6 +24,12 @@ kalenderSida='kalenderSidans id'
 json ger **anamn** och en array som heter **event** den innehåller alla event. varje event har **aktiv**, **id**, **innehall**, **skapadAv**, **startTid**, **slutTid**, **titel**
 
 ***
+
+om inga inputs är satta så kommer alla kalendrar för den användare som äger nyckeln fram. denna json inehåller allt som behövs för att använda de jsons åvanför. man får **id**, **titel** och **privat**
+
+***
+
+
 ``` js
 function init(){
                 var xhttp = new XMLHttpRequest();
@@ -35,8 +41,8 @@ function init(){
                     console.log(json.titel);
                 }
                 };
-                xhttp.open("POST", "kalenderjson.php", true);
+                xhttp.open("post", "../../api.php", true);
                 xhttp.setRequestHeader("Content-type", "application/x-www-form-urlencoded");
-                xhttp.send("anvandare=1&kalender=1");
+                xhttp.send("nyckel=JIOAJWWNPA259FB&tjanst=kalender&typ=JSON");
 }
 ```
