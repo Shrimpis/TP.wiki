@@ -13,6 +13,19 @@ För att kunna använda dessa webbtjänster, blogg, wiki och kalender, så måst
 ### Hur man använder API
 För att få tillgång till webbtjänsterna så behövs en API-nyckel. Denna fås när kundens tjänster aktiveras och kan ändras eller återskapas genom att kontakta The Provider. För att göra ett anropa på API så måste det ske genom en POST-metod, men i det följande exempel så sker det genom en GET-metod för att du ska kunna lättare förstå hur vår API är uppbyggd.
 
+### Variabler för början av ett anrop:
+
+| Variabler | Inmatning | Beskrivning |
+|-----------|-----|-------------|
+| nyckel | varchar | Den unika nyckeln som bevisar att du har tillgång till tjänsten |
+| tjanst | blogg/wiki/kalender | Bestämmer vilken tjänst det är som du vill använda dig av |
+| typ | function/json | Bestämmer om du vill kalla på en funktion eller visa information med json |
+| handling | skapa/redigera/tabort | Bestämmer om du vill skapa, redigera eller ta bort information |
+| funktion | Exempel: skapaBlogg | Bestämmer vilken funktion av webbtjänsten du vill använda |
+
+Dessa variabler måste vara med i anropet för att kunna specificera vad det är du vill göra, samt bevisa att du har rättigheter till att göra så. 
+
+
 #### Ett exempel på ett anrop:
 
 api.php?**nyckel**=v4Pgf9qra2&**tjanst**=blogg&**typ**=function&**handling**=skapa&**funktion**=skapaBlogg&**titel**=
