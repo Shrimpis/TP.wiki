@@ -23,7 +23,7 @@ För att få tillgång till webbtjänsterna så behövs en API-nyckel. Denna få
 | handling | skapa/redigera/tabort | Bestämmer om du vill skapa, redigera eller ta bort information |
 | funktion | Exempel: skapaBlogg | Bestämmer vilken funktion av webbtjänsten du vill använda |
 
-Dessa variabler måste vara med i anropet för att kunna specificera vad det är du vill göra, samt bevisa att du har rättigheter till att göra så. Om du vill veta mer om hur du visar upp en blogg/wiki/kalender med våran JSON var vänligen kolla in [Funktioner för Blogg:JSON](https://github.com/Shrimpis/TP/wiki/Funktioner-för-Blogg:-JSON), [Funktioner för Wiki:JSON](https://github.com/Shrimpis/TP/wiki/Funktioner-för-Wiki:-Json) och [Funktioner för Kalender:JSON](https://github.com/Shrimpis/TP/wiki/Funktioner-för-Kalender:-Json).
+Dessa variabler måste vara med i anropet för att kunna specificera vad det är du vill göra, samt bevisa att du har rättigheter till att göra så. Om du vill veta mer om hur du visar upp en blogg/wiki/kalender med våran JSON var vänligen kolla in våra JSON funktioner för [Blogg](https://github.com/Shrimpis/TP/wiki/Funktioner-för-Blogg:-JSON), [Wiki](https://github.com/Shrimpis/TP/wiki/Funktioner-för-Wiki:-Json) och [Kalender](https://github.com/Shrimpis/TP/wiki/Funktioner-för-Kalender:-Json).
 
 
 #### Ett exempel på ett anrop:
