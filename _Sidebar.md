@@ -1,5 +1,5 @@
 ##### API
-* [API: Hur man använder vår API](https://github.com/Shrimpis/TP/wiki/Funktioner-f%C3%B6r-API)
+* [API: Hur den funkar](https://github.com/Shrimpis/TP/wiki/Funktioner-f%C3%B6r-API)
 
 ##### Blogg
 * [Blogg: Skapa, Redigera och ta bort](https://github.com/Shrimpis/TP/wiki/Funktioner-f%C3%B6r-Blogg:-Skapa,-Redigera-och-ta-bort)
