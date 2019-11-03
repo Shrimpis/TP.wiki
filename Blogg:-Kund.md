@@ -9,7 +9,7 @@ När man gör en förfrågning mot våran bloggtjänst så krävs det att man sk
 | Variabel | Typ/Input | Beskrivning |
 |----------|-----|-------------|
 |nyckel|varchar|API-nyckeln som verifierar att användaren har tillgång till tjänsten|
-|tjanst|blogg|Vilken tjänst som ska kallas och användas|
+|tjanst|blogg/wiki/kalender|Vilken tjänst som ska kallas och användas|
 |typ|function/json|Väljer om du antingen vill kalla en funktion eller visa upp information från en JSON|
 |handling|skapa/redigera/tabort|Väljer vilken typ av funktion som ska kallas|
 
