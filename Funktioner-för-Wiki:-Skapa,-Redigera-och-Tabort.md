@@ -169,6 +169,22 @@ _privatiseraWiki_:
 18.	$WikiId = $_POST['WikiId']; 
 19.	$privat = $_POST['privat'];  
 20.      $result = $conn->query("SELECT * FROM Wiki where id= $WikiId ");
-21.	$uppdateraTjanst = "UPDATE tjanst SET privat = '{$privat}' WHERE id = $tjanstId ";
+21.	     if($privat==1){
+                    $uppdateraTjanst = "UPDATE tjanst SET privat = '0' WHERE id = $tjanstId ";
+                    $conn->query($uppdateraTjanst);
+                    hantering('202','wikin är privat');
+                }
+22.          else if($privat==0){
+                    $uppdateraTjanst = "UPDATE tjanst SET privat = '1' WHERE id = $tjanstId ";
+                    $conn->query($uppdateraTjanst);
+                    hantering('202','wikin är öppet');
+                }
+23.          else{
+                    hantering('400','kunde ej exkvera');
+                } 
+            }
+24.          else{
+                hantering('400','något har gått fel med anvandare');
+            }
 ```
-Variabler som används: **WikiId** och **privat**. privat är antingen 1 eller 0 (true eller false). Denna funktion kan alltså både privatisera eller avprivatisera en wiki beroende på vilka värden man skickar med.
+Variabler som används: **WikiId**. privat är antingen 1 eller 0 (true eller false). Denna funktion kan alltså både privatisera eller avprivatisera en wiki beroende på vilka värden man skickar med.
