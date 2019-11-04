@@ -42,7 +42,7 @@ _flaggaKommentar:_
 | kommentarid | int | Bestämmer vilken kommentar som ska flaggas |
 | anvandarID | int | Bestämmer vilken användare som gjorde flaggningen |
 
--gillaInlagg:_
+_gillaInlagg:_
 
 | Variabler | Typ | Beskrivning |
 |-----------|-----|-------------|
