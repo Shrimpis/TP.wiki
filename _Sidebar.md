@@ -25,3 +25,4 @@
 * [Statuskoder](https://github.com/Shrimpis/TP/wiki/Statuskoder)
 * [Variabellista](https://github.com/Shrimpis/TP/wiki/Variabellista)
 * [Licensavtal](https://github.com/Shrimpis/TP/wiki/Licensavtal)
+* [Login](https://github.com/Shrimpis/TP/wiki/Login)
